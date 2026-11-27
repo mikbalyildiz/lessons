@@ -4,118 +4,77 @@
 
 </div>
 
-# 📊 9. Hafta · Gerçek Veriyle İnfografik
+# 📊 9. Hafta · İnfografik Tasarımı
 
-<img src="https://img.shields.io/badge/9.%20Hafta-%C4%B0nfografik%20Tasar%C4%B1m%C4%B1-6366f1?style=for-the-badge" alt="9. Hafta: İnfografik Tasarımı"> <img src="https://img.shields.io/badge/%C3%96l%C3%A7%C3%BC-800%20%C3%97%202000%20px-334155?style=for-the-badge" alt="Ölçü: 800 × 2000 px"> <img src="https://img.shields.io/badge/Puan-100-f59e0b?style=for-the-badge" alt="Puan: 100"> <img src="https://img.shields.io/badge/Kitap-B%C3%B6l%C3%BCm%209%20%C2%B7%20s.177-0ea5e9?style=for-the-badge" alt="Kitap: Bölüm 9 · s.177">
+<img src="https://img.shields.io/badge/9.%20Hafta-%C4%B0nfografik%20Tasar%C4%B1m%C4%B1-6366f1?style=for-the-badge" alt="9. Hafta: İnfografik Tasarımı"> <img src="https://img.shields.io/badge/Kitap-9.%20B%C3%B6l%C3%BCm%20%C2%B7%20s.177-0ea5e9?style=for-the-badge" alt="Kitap: 9. Bölüm · s.177"> <img src="https://img.shields.io/badge/%C3%96l%C3%A7%C3%BC-A4%20dikey%20%2F%201080%20%C3%97%201350%20px-334155?style=for-the-badge" alt="Ölçü: A4 dikey / 1080 × 1350 px"> <img src="https://img.shields.io/badge/Puan-100-f59e0b?style=for-the-badge" alt="Puan: 100">
 
-> **🎯 Amaç:** Gerçek bir veri setini seçip doğru grafik türleriyle, bir bakışta anlaşılan ve kaynağı belli bir infografik tasarla.
+> [!TIP]
+> 📄 **Bu haftanın ders kitabı:** [Bolum-09-Infografik-Tasarimi.pdf](Bolum-09-Infografik-Tasarimi.pdf) (9. Bölüm). Tıkla, oku, indir.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [📖 Konular](#ders) · [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+**Hızlı erişim:** [📖 Konular](#konular) · [🎓 Hedefler](#hedefler) · [🎯 Görev](#gorev) · [⭐ Puanlama](#puanlama) · [📄 PDF](Bolum-09-Infografik-Tasarimi.pdf)
 
-<a id="ders"></a>
+---
+<a id="konular"></a>
 ## 📖 Bu haftanın konuları
 
-1. İnfografik nedir?
-2. Hangi veri, hangi grafik?
-3. İyi bir infografiğin ilkeleri
-4. Canva'da infografik araçları
-5. Uygulama: "Korkut Kahve'de Bir Kış" infografiği
+| Konu | Kitap sayfası |
+|---|:---:|
+| Konu 1 — İnfografik Nedir? | 179 |
+| Konu 2 — Hangi Veri, Hangi Grafik? | 180 |
+| Konu 3 — İyi Bir İnfografiğin İlkeleri | 182 |
+| Konu 4 — Canva'da İnfografik Araçları | 184 |
+| Konu 5 — Uygulama: "Korkut Kahve'de Bir Kış" İnfografiği | 185 |
+| Kendin Dene — Gerçek Veriyle İnfografik | 187 |
+| Bölümün Özeti — Akılda Kalsın | 188 |
+| Değerlendirme Soruları | 189 |
 
-## 🎓 Öğrenim çıktıları
+<a id="hedefler"></a>
+## 🎓 Bu haftanın hedefleri
 
-Bu haftanın sonunda öğrenci:
+Bu haftanın sonunda şunları yapabileceksiniz:
 
-- İnfografiğin amacını açıklar.
-- Veri türüne uygun grafik seçer.
-- Gerçek ve kaynaklı bir veriyle infografik tasarlar.
+- İnfografiği ve veri görselleştirmeyi tanımlamak; infografik türlerini ayırt etmek
+- Sütun, çizgi ve pasta grafiği ile piktogramı doğru veri için seçmek
+- Tek ana mesaj, büyük rakam, ikon tutarlılığı ve renk kodlama ilkelerini uygulamak
+- Veriyi yanıltıcı biçimde gösteren grafikleri tanımak; veri kaynağını belirtmek
+- Canva'da grafik, ikon ve tablo kullanarak bir infografik tasarlamak
 
 [⬆️ Başa dön](#icindekiler)
 
 ---
 <a id="gorev"></a>
-## 🎯 Görev
+## 🎯 Kendin Dene: Gerçek Veriyle İnfografik
 
-| ☕ Derste birlikte | 🚀 Kendin dene (teslim edilecek) |
-|---|---|
-| **"Korkut Kahve'de Bir Kış" infografiği**<br>Kış aylarında satılan kahve türleri, en yoğun saatler ve sıcaklıkla satış ilişkisi; çubuk grafik, pasta grafik ve ikon dizisiyle. | **Gerçek veriyle infografik**<br>Markanla veya ilgini çeken bir konuyla ilgili **gerçek bir veri** bul (ör. TÜİK, resmi kurumlar, haber kaynakları) ve **en az 3 farklı görselleştirme** içeren bir infografik tasarla. Kaynağı mutlaka yaz. |
+Gerçek bir veriyle infografik hazırlayın. Konu seçenekleri: markanızın sektörü (ör. Türkiye'de kahve tüketimi), Bayburt (nüfus, öğrenci sayısı, turizm), sınıfınızda yapacağınız küçük bir anket ("Günde kaç saat telefon kullanıyorsunuz?") veya bir süreç ("Bölümümüze kayıt nasıl yapılır?").
 
-<a id="bilgi"></a>
-## 💡 Bilmen gerekenler
+### ✅ Görev şartları
 
-- **Hangi veri, hangi grafik?:** **Karşılaştırma**: çubuk. **Zaman içindeki değişim**: çizgi. **Bütünün parçaları**: pasta/halka (en fazla 5 dilim). **Tek çarpıcı sayı**: büyük rakam + ikon.
-- **İyi infografik:** Tek bir ana soru sorar, yukarıdan aşağıya bir hikâye anlatır, **kaynak** gösterir ve gereksiz süs içermez.
-- **Canva araçları:** **Öğeler > Grafikler** ile çubuk, çizgi ve pasta grafik ekleyip verileri tablo gibi girebilirsin. İkon dizileri için aynı ikonu çoğalt.
-- **Dürüst grafik:** Çubuk grafikte eksen **0'dan başlamalı**. Ölçeği bozmak veriyi olduğundan farklı gösterir.
+Teslim etmeden önce hepsini işaretle:
 
-[⬆️ Başa dön](#icindekiler)
-
-<a id="adimlar"></a>
-## 🧭 Adım adım
-
-1. **Soruyu belirle** · İnfografiğin cevapladığı tek soru: "Türkiye'de en çok hangi içecek tüketiliyor?" gibi.
-2. **Veriyi bul ve not al** · Güvenilir bir kaynaktan en az 3 veri parçası. Kaynak adı, yıl ve bağlantıyı kaydet.
-3. **Hikâye sırası kur** · Başlık → çarpıcı sayı → karşılaştırma → değişim → sonuç/çağrı.
-4. **800 × 2000 px tasarım aç** · Canva'da **İnfografik** veya Özel boyut.
-5. **Grafikleri ekle** · Öğeler > Grafikler. Verileri gir, renkleri paletine göre ayarla.
-6. **Bölümleri ayır** · Her bölümün ara başlığı olsun, arada yeterli beyaz alan bırak.
-7. **Kaynak ve logo** · En alta "Kaynak: ..." satırı ve marka logosu.
-8. **İndir** · **PNG** (ekran için) ve **PDF Standart**.
-
-[⬆️ Başa dön](#icindekiler)
-
-<a id="teslim"></a>
-## 📦 Teslim edilecekler
-
-Dosya adı örneği: `ogrenciNo_AdSoyad_hafta09_infografik.pdf`
-
-| Ne? | Ölçü | Format |
-|---|---|---|
-| İnfografik | 800 × 2000 px | PNG + PDF Standart |
-| Veri kaynakları (ad, yıl, bağlantı) | — | Metin |
-| Canva görüntüleme bağlantısı | — | Bağlantı |
+- [ ] Ölçü **A4 dikey** veya **1080 × 1350 px** (karusel olarak).
+- [ ] Tek ana mesajı söyleyen bir başlık; en az bir büyük rakam ve iki farklı türde grafik (veya bir grafik + bir piktogram).
+- [ ] Her grafik doğru türde olsun (karşılaştırma–sütun, zaman–çizgi, pay–pasta); eksenler 0'dan başlasın, pasta toplamı 100 olsun.
+- [ ] İkonlar aynı stilde; renkler anlam taşısın (aynı kategori her yerde aynı renk).
+- [ ] En altta veri kaynağı yazılsın (TÜİK, kurum sitesi veya "Sınıf anketi, 25 kişi").
+- [ ] **PNG** veya **PDF Standart** olarak indirin; Canva görüntüleme bağlantısını da teslim edin.
 
 > [!IMPORTANT]
-> Teslim süresi: **bir sonraki ders başlamadan**. Genel kurallar için [📌 Teslim kuralları](../#teslim-kurallari).
-
-<a id="kontrol"></a>
-## ✅ Teslim etmeden önce kontrol et
-
-- [ ] Tek bir ana soru var ve başlıkta açıkça görülüyor.
-- [ ] Veri gerçek ve kaynağı yazılı.
-- [ ] En az 3 farklı görselleştirme var.
-- [ ] Grafik türleri veriye uygun seçildi.
-- [ ] Çubuk grafiklerde eksen 0'dan başlıyor.
-- [ ] Yukarıdan aşağıya mantıklı bir akış var.
-- [ ] Paletin ve logon kullanıldı.
-- [ ] Pro öğe yok.
+> Teslimden önce tasarımda **taç simgeli (Pro) öğe** kalmadığını kontrol et. Genel kurallar: [📌 Teslim kuralları](../#teslim-kurallari)
 
 [⬆️ Başa dön](#icindekiler)
 
 <a id="puanlama"></a>
-## ⭐ Puanlama
+## ⭐ Değerlendirmede bakılacak noktalar
 
 | Ölçüt | Puan | |
 |---|:---:|---|
-| Veri seçimi, doğruluğu ve kaynak gösterimi | **25** | `█████░░░░░░░░░░░░░░░` |
-| Doğru grafik türü seçimi | **25** | `█████░░░░░░░░░░░░░░░` |
-| Hikâye akışı ve bilgi hiyerarşisi | **20** | `████░░░░░░░░░░░░░░░░` |
-| Görsel tasarım ve okunabilirlik | **20** | `████░░░░░░░░░░░░░░░░` |
-| Teslim kuralları | **10** | `██░░░░░░░░░░░░░░░░░░` |
+| Doğru grafik türü ve dürüst gösterim | **25** | `█████░░░░░░░░░░░░░░░` |
+| Tek ana mesaj ve akış | **20** | `████░░░░░░░░░░░░░░░░` |
+| Büyük rakam, hiyerarşi ve okunabilirlik | **20** | `████░░░░░░░░░░░░░░░░` |
+| İkon ve renk tutarlılığı | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Gerçek veri ve kaynak gösterimi | **20** | `████░░░░░░░░░░░░░░░░` |
 | **Toplam** | **100** | |
-
-<a id="ipuclari"></a>
-## ✨ İpuçları
-
-- En çarpıcı sayıyı en üste, çok büyük yaz. İnsanlar önce onu hatırlar.
-- Pasta grafikte 5'ten fazla dilim varsa çubuk grafiğe geç.
-- Renkleri anlam için kullan: aynı kategori her grafikte aynı renk.
-
-## 🚫 Sık yapılan hatalar
-
-- Uydurma veya kaynaksız sayılar.
-- 3D grafikler ve gereksiz gölgeler (veriyi bozar).
-- Bir bölüme çok fazla grafik sıkıştırmak.
 
 [⬆️ Başa dön](#icindekiler)
 

@@ -6,57 +6,76 @@
 
 # 🎞️ 10. Hafta · Animasyonun Temelleri
 
-<img src="https://img.shields.io/badge/Kitap-B%C3%B6l%C3%BCm%2010-0ea5e9?style=for-the-badge" alt="Kitap"> <img src="https://img.shields.io/badge/%C3%87%C4%B1kt%C4%B1-MP4%20%2F%20GIF-ec4899?style=for-the-badge" alt="Çıktı">
+<img src="https://img.shields.io/badge/10.%20Hafta-Animasyonun%20Temelleri-a855f7?style=for-the-badge" alt="10. Hafta: Animasyonun Temelleri"> <img src="https://img.shields.io/badge/Kitap-10.%20B%C3%B6l%C3%BCm%20%C2%B7%20s.194-0ea5e9?style=for-the-badge" alt="Kitap: 10. Bölüm · s.194"> <img src="https://img.shields.io/badge/%C3%96l%C3%A7%C3%BC-1080%20%C3%97%201350%20%2F%201920%20px-334155?style=for-the-badge" alt="Ölçü: 1080 × 1350 / 1920 px"> <img src="https://img.shields.io/badge/Puan-100-f59e0b?style=for-the-badge" alt="Puan: 100">
 
-> **🎯 Amaç:** Hareketin nasıl çalıştığını anlamak ve markan için ölçülü, amaca uygun bir animasyonlu gönderi hazırlamak.
+> [!TIP]
+> 📄 **Bu haftanın ders kitabı:** [Bolum-10-Animasyonun-Temelleri.pdf](Bolum-10-Animasyonun-Temelleri.pdf) (10. Bölüm). Tıkla, oku, indir.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [📖 Konular](#ders) · [🎓 Çıktılar](#cikti) · [🔑 Kavramlar](#kavram) · [🚀 Uygulama](#uygulama)
+**Hızlı erişim:** [📖 Konular](#konular) · [🎓 Hedefler](#hedefler) · [🎯 Görev](#gorev) · [⭐ Puanlama](#puanlama) · [📄 PDF](Bolum-10-Animasyonun-Temelleri.pdf)
 
 ---
-<a id="ders"></a>
+<a id="konular"></a>
 ## 📖 Bu haftanın konuları
 
-1. Animasyon nasıl çalışır?
-2. İyi bir hareketin ilkeleri
-3. GIF, MP4 ve sosyal medyada hareket
-4. Canva'da animasyon
-5. Uygulama: Animasyonlu açılış gönderisi
+| Konu | Kitap sayfası |
+|---|:---:|
+| Konu 1 — Animasyon Nasıl Çalışır? | 196 |
+| Konu 2 — İyi Bir Hareketin İlkeleri | 198 |
+| Konu 3 — GIF, MP4 ve Sosyal Medyada Hareket | 200 |
+| Konu 4 — Canva'da Animasyon | 202 |
+| Konu 5 — Uygulama: Animasyonlu Açılış Gönderisi | 204 |
+| Kendin Dene — Markanın Animasyonlu Gönderisi | 206 |
+| Bölümün Özeti — Akılda Kalsın | 207 |
+| Değerlendirme Soruları | 208 |
 
-<a id="cikti"></a>
-## 🎓 Öğrenim çıktıları
+<a id="hedefler"></a>
+## 🎓 Bu haftanın hedefleri
 
-Bu haftanın sonunda öğrenci:
+Bu haftanın sonunda şunları yapabileceksiniz:
 
-- Animasyonun kare (frame) mantığını açıklar.
-- Zamanlama, yumuşatma ve sıralama gibi hareket ilkelerini uygular.
-- GIF ve MP4 arasındaki farkı bilerek doğru formatı seçer.
-- Canva'da sayfa ve öğe animasyonlarıyla bir gönderiyi canlandırır.
-
-<a id="kavram"></a>
-## 🔑 Temel kavramlar
-
-| Kavram | Kısaca |
-|---|---|
-| **Kare (frame)** | Animasyonu oluşturan tek tek görüntüler. Art arda hızlı gösterilince hareket algılanır. |
-| **Zamanlama** | Hareketin süresi. Çok hızlı olursa fark edilmez, çok yavaş olursa sıkar. |
-| **Yumuşatma (easing)** | Hareketin yavaş başlayıp yavaş bitmesi; doğal görünür. |
-| **GIF** | Sessiz, kısa, döngülü; renk sayısı sınırlı. |
-| **MP4** | Ses içerebilir, daha kaliteli ve küçük dosya; sosyal medya için tercih edilir. |
+- Animasyonu, kareyi ve kare hızını (FPS) açıklamak; hareket yanılsamasının nasıl oluştuğunu söylemek
+- Animasyon türlerini ve hareketli grafik (motion graphics) kavramını tanımak
+- Zamanlama, yumuşak giriş/çıkış, sıkıştırma–uzatma ve sahneleme ilkelerini açıklamak
+- GIF ile MP4 arasındaki farkı bilmek ve işe uygun olanı seçmek
+- Sosyal medyada hareketli tasarımın kurallarını ve erişilebilirlik uyarılarını uygulamak
+- Canva'da öğe animasyonu, sayfa animasyonu, süre ve sayfa geçişi kullanarak animasyonlu bir gönderi hazırlamak
 
 [⬆️ Başa dön](#icindekiler)
 
 ---
-<a id="uygulama"></a>
-## 🚀 Haftanın uygulaması
+<a id="gorev"></a>
+## 🎯 Kendin Dene: Markanın Animasyonlu Gönderisi
 
-| ☕ Derste birlikte | 🚀 Kendin dene |
-|---|---|
-| **Korkut Kahve animasyonlu açılış gönderisi** | **Markanın animasyonlu gönderisi**<br>6. haftadaki sosyal medya tasarımlarından birini Canva animasyonlarıyla canlandır. |
+Kendi markanız için 5–8 saniyelik animasyonlu bir sosyal medya gönderisi hazırlayın. Bu gönderi dönem projesindeki dijital kampanyanın parçası olacak.
 
-- **Ölçü:** 1080 × 1080 px · **Süre:** 5–10 saniye · **Format:** MP4 (ve isteğe bağlı GIF)
-- Her öğeye farklı animasyon verme; **en fazla 2–3 animasyon türü** kullan.
-- En önemli mesaj ekranda okunacak kadar uzun kalsın.
+### ✅ Görev şartları
+
+Teslim etmeden önce hepsini işaretle:
+
+- [ ] Ölçü **1080 × 1350** veya **1080 × 1920 px**; toplam süre **5–8 saniye**.
+- [ ] Öğeler sırayla girsin (sahneleme): önce başlık, sonra görsel, en son eylem çağrısı.
+- [ ] En fazla iki efekt türü; saniyede üçten fazla yanıp sönme yok.
+- [ ] En az iki sayfa ve aralarında bir sayfa geçişi; sayfa süreleri bilinçli ayarlanmış.
+- [ ] Ses kapalıyken de anlaşılsın; son kare tek başına mesajı versin.
+- [ ] **MP4** ve **GIF** olarak indirin; iki dosyanın boyutunu teslim notunuza yazın.
+
+> [!IMPORTANT]
+> Teslimden önce tasarımda **taç simgeli (Pro) öğe** kalmadığını kontrol et. Genel kurallar: [📌 Teslim kuralları](../#teslim-kurallari)
+
+[⬆️ Başa dön](#icindekiler)
+
+<a id="puanlama"></a>
+## ⭐ Değerlendirmede bakılacak noktalar
+
+| Ölçüt | Puan | |
+|---|:---:|---|
+| Sahneleme ve zamanlama (sıra, hız, süre) | **30** | `██████░░░░░░░░░░░░░░` |
+| Hareketin ölçülü kullanımı (en fazla iki efekt, erişilebilirlik) | **20** | `████░░░░░░░░░░░░░░░░` |
+| İlk saniyede dikkat ve son karenin anlaşılırlığı | **20** | `████░░░░░░░░░░░░░░░░` |
+| Kurumsal kimlikle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Doğru format, ölçü ve eksiksiz teslim | **15** | `███░░░░░░░░░░░░░░░░░` |
+| **Toplam** | **100** | |
 
 [⬆️ Başa dön](#icindekiler)
 

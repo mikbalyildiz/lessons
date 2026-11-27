@@ -6,56 +6,78 @@
 
 # 🎬 11. Hafta · Kısa Video Tasarımı
 
-<img src="https://img.shields.io/badge/Kitap-B%C3%B6l%C3%BCm%2011-0ea5e9?style=for-the-badge" alt="Kitap"> <img src="https://img.shields.io/badge/%C3%87%C4%B1kt%C4%B1-Reels%20%C2%B7%20MP4-ec4899?style=for-the-badge" alt="Çıktı">
+<img src="https://img.shields.io/badge/11.%20Hafta-K%C4%B1sa%20Video%20Tasar%C4%B1m%C4%B1-ef4444?style=for-the-badge" alt="11. Hafta: Kısa Video Tasarımı"> <img src="https://img.shields.io/badge/Kitap-11.%20B%C3%B6l%C3%BCm%20%C2%B7%20s.213-0ea5e9?style=for-the-badge" alt="Kitap: 11. Bölüm · s.213"> <img src="https://img.shields.io/badge/%C3%96l%C3%A7%C3%BC-1080%20%C3%97%201920%20%C2%B7%2015%E2%80%9330%20sn-334155?style=for-the-badge" alt="Ölçü: 1080 × 1920 · 15–30 sn"> <img src="https://img.shields.io/badge/Puan-100-f59e0b?style=for-the-badge" alt="Puan: 100">
 
-> **🎯 Amaç:** Telefonla çekilen görüntüleri Canva'da kurgulayarak markan için dikey bir tanıtım videosu hazırlamak.
+> [!TIP]
+> 📄 **Bu haftanın ders kitabı:** [Bolum-11-Kisa-Video-Tasarimi.pdf](Bolum-11-Kisa-Video-Tasarimi.pdf) (11. Bölüm). Tıkla, oku, indir.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [📖 Konular](#ders) · [🎓 Çıktılar](#cikti) · [🎥 Çekim ipuçları](#cekim) · [🚀 Uygulama](#uygulama)
+**Hızlı erişim:** [📖 Konular](#konular) · [🎓 Hedefler](#hedefler) · [🎯 Görev](#gorev) · [⭐ Puanlama](#puanlama) · [📄 PDF](Bolum-11-Kisa-Video-Tasarimi.pdf)
 
 ---
-<a id="ders"></a>
+<a id="konular"></a>
 ## 📖 Bu haftanın konuları
 
-1. Kısa video ve temel kavramlar
-2. Kısa videonun kurgusu
-3. Telefonla çekim ipuçları
-4. Ses, müzik, altyazı ve güvenli bölge
-5. Canva'da video
-6. Uygulama: Korkut Kahve Reels'i
+| Konu | Kitap sayfası |
+|---|:---:|
+| Konu 1 — Kısa Video ve Temel Kavramlar | 215 |
+| Konu 2 — Kısa Videonun Kurgusu | 217 |
+| Konu 3 — Telefonla Çekim İpuçları | 219 |
+| Konu 4 — Ses, Müzik, Altyazı ve Güvenli Bölge | 220 |
+| Konu 5 — Canva'da Video | 222 |
+| Konu 6 — Uygulama: Korkut Kahve Reels'i | 223 |
+| Kendin Dene — Markanın Tanıtım Videosu | 225 |
+| Bölümün Özeti — Akılda Kalsın | 226 |
+| Değerlendirme Soruları | 227 |
 
-<a id="cikti"></a>
-## 🎓 Öğrenim çıktıları
+<a id="hedefler"></a>
+## 🎓 Bu haftanın hedefleri
 
-Bu haftanın sonunda öğrenci:
+Bu haftanın sonunda şunları yapabileceksiniz:
 
-- Kısa videonun giriş, gelişme ve kapanış kurgusunu planlar.
-- Telefonla dengeli, iyi ışıklı görüntüler çeker.
-- Müzik, altyazı ve güvenli bölgeye dikkat ederek videoyu Canva'da kurgular.
-- Videoyu sosyal medyaya uygun formatta dışa aktarır.
-
-<a id="cekim"></a>
-## 🎥 Çekim ipuçları
-
-- Telefonu **dikey** tut, kamerayı sabit tutmak için iki elini kullan veya bir yere yasla.
-- Pencere kenarı gibi **gün ışığı** alan yerlerde çek.
-- Her sahneyi **3–5 saniye** fazladan çek; kurguda kesmek kolaydır.
-- Yazı ve altyazıları üst ve alttaki arayüz alanlarına denk getirme (**güvenli bölge**).
-- Telifli müzik kullanma; Canva içindeki müzikleri tercih et.
+- Kısa dikey videonun ölçülerini, süresini ve temel video kavramlarını (çekim, sahne, kurgu, kesme, geçiş) açıklamak
+- Kanca – içerik – eylem çağrısı yapısıyla bir kısa video kurgulamak
+- Senaryo ve hikâye tahtası (storyboard) hazırlamak
+- Telefonla iyi bir çekim yapmanın temel kurallarını uygulamak
+- Müzik telifini, ses dengesini ve altyazının önemini bilmek; Reels güvenli bölgesini gözetmek
+- Canva video editöründe videoları kırpmak, bölmek, sıralamak; müzik, yazı ve altyazı eklemek ve MP4 olarak indirmek
 
 [⬆️ Başa dön](#icindekiler)
 
 ---
-<a id="uygulama"></a>
-## 🚀 Haftanın uygulaması
+<a id="gorev"></a>
+## 🎯 Kendin Dene: Markanın Tanıtım Videosu
 
-| ☕ Derste birlikte | 🚀 Kendin dene |
-|---|---|
-| **Korkut Kahve Reels'i** | **Markanın tanıtım videosu**<br>Markanı tanıtan kısa bir dikey video hazırla. |
+Kendi markanız için 15–30 saniyelik dikey bir tanıtım videosu hazırlayın. Bu video, dönem projesindeki dijital tanıtım kampanyasının son ve en önemli parçasıdır.
 
-- **Ölçü:** 1080 × 1920 px · **Süre:** 15–30 saniye · **Format:** MP4
-- İlk 2 saniyede dikkat çek, sonda logo ve bir çağrı (takip et, ziyaret et) olsun.
-- Altyazı ekle; videoların çoğu sessiz izlenir.
+### ✅ Görev şartları
+
+Teslim etmeden önce hepsini işaretle:
+
+- [ ] Önce en az **5 kareli bir hikâye tahtası** çizin (kâğıt veya Canva); her karede sahne, ekrandaki yazı ve süre yazsın.
+- [ ] Video **1080 × 1920**, **15–30 saniye**; kanca – içerik – eylem çağrısı yapısında.
+- [ ] En az 3 çekim (kendi çekiminiz önerilir; stok video da olabilir) ve en az bir ara görüntü (B-roll).
+- [ ] Yazılar ve logo güvenli bölgede; sessiz izlendiğinde de anlaşılsın (yazı/altyazı).
+- [ ] Müzik yalnızca Canva kütüphanesinden veya telifsiz kaynaktan; konuşma varsa müzik altında kalsın.
+- [ ] Markanızın renkleri, yazı tipleri ve logosu kullanılsın; geçiş en fazla bir iki yerde.
+- [ ] **MP4 (1080p)** olarak indirin; hikâye tahtasını ve kapak görselini de teslim edin.
+
+> [!IMPORTANT]
+> Teslimden önce tasarımda **taç simgeli (Pro) öğe** kalmadığını kontrol et. Genel kurallar: [📌 Teslim kuralları](../#teslim-kurallari)
+
+[⬆️ Başa dön](#icindekiler)
+
+<a id="puanlama"></a>
+## ⭐ Değerlendirmede bakılacak noktalar
+
+| Ölçüt | Puan | |
+|---|:---:|---|
+| Kurgu yapısı (kanca, içerik, eylem çağrısı) ve hikâye tahtası | **25** | `█████░░░░░░░░░░░░░░░` |
+| Çekim ve kurgu kalitesi (ışık, sabitlik, süreler, kesmeler) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Yazı, altyazı ve güvenli bölge | **20** | `████░░░░░░░░░░░░░░░░` |
+| Ses ve müzik (telif, denge) | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Kurumsal kimlikle tutarlılık ve kapak görseli | **20** | `████░░░░░░░░░░░░░░░░` |
+| **Toplam** | **100** | |
 
 [⬆️ Başa dön](#icindekiler)
 
