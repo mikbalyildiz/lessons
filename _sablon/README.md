@@ -10,18 +10,15 @@
 
 </div>
 
-<!-- Rozet rengi ve yazısı: https://img.shields.io/badge/ETİKET-YAZI-RENK?style=for-the-badge
-     Boşluk yerine %20 yazın. -->
+<!-- Rozet: https://img.shields.io/badge/ETİKET-YAZI-RENK?style=for-the-badge  (boşluk yerine %20) -->
 
-<a id="icindekiler"></a>
-## 🧭 Hızlı erişim
+## 🗓️ Haftalar
+
+Haftana tıkla, o haftanın sayfası açılsın. 👇
 
 | Hafta | Konu | Proje | |
 |:---:|---|---|:---:|
-| 1 | Giriş | — | [➡️ Git](#hafta-01) |
-| **2** | Haftanın konusu | 🚀 **Proje adı** | [➡️ Git](#hafta-02) |
-
-Ayrıca: [📌 Teslim kuralları](#teslim-kurallari)
+| **1** | Haftanın konusu | 🚀 **[Proje adı](hafta-01-proje-adi/)** | [➡️ Aç](hafta-01-proje-adi/) |
 
 ---
 <a id="teslim-kurallari"></a>
@@ -32,58 +29,3 @@ Ayrıca: [📌 Teslim kuralları](#teslim-kurallari)
 
 > [!WARNING]
 > - Dikkat edilecek kural
-
-[⬆️ Başa dön](#icindekiler)
-
----
-## 🗓️ Haftalar
-
-<a id="hafta-01"></a>
-### 📖 1. Hafta · Giriş
-
-Haftanın kısa özeti.
-
-[⬆️ Başa dön](#icindekiler)
-
-<a id="hafta-02"></a>
-### 🚀 2. Hafta · Proje adı
-
-> **🎯 Amaç:** Projenin amacı.
-
-#### 🎯 Görev
-
-| 📖 Derste birlikte | 🚀 Kendin dene (teslim edilecek) |
-|---|---|
-| Derste yapılacak örnek | Öğrencinin teslim edeceği görev |
-
-<details>
-<summary><b>💡 Bilmen gerekenler</b> (açmak için tıkla)</summary>
-
-- **Kavram:** Açıklama
-
-</details>
-
-#### 🧭 Adım adım
-
-1. **Adım** · Açıklama
-2. **Adım** · Açıklama
-
-#### 📦 Teslim edilecekler
-
-| Ne? | Ölçü | Format |
-|---|---|---|
-| Dosya | — | PDF |
-
-#### ✅ Teslim etmeden önce kontrol et
-
-- [ ] Kontrol maddesi
-
-#### ⭐ Puanlama
-
-| Ölçüt | Puan |
-|---|:---:|
-| Ölçüt 1 | **50** |
-| Ölçüt 2 | **50** |
-| **Toplam** | **100** |
-
-[⬆️ Başa dön](#icindekiler)

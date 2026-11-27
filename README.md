@@ -26,8 +26,8 @@ Dersine tıkla, haftanı bul, başla. 🚀
 <details>
 <summary><b>👩‍🏫 Öğretmen notu: yeni ders nasıl eklenir?</b></summary>
 
-1. [`_sablon`](_sablon/) klasöründeki `README.md` dosyasını açıp içeriğini kopyalayın.
-2. **Add file → Create new file** ile `002-ders-adi/README.md` oluşturun (klasör adında Türkçe karakter ve boşluk kullanmayın) ve şablonu yapıştırıp doldurun.
+1. [`_sablon`](_sablon/) klasöründeki dosyaları örnek alın: dersin ana sayfası `README.md`, her hafta ise `hafta-NN-ad/README.md` klasöründe.
+2. **Add file → Create new file** ile `002-ders-adi/README.md` ve `002-ders-adi/hafta-01-ad/README.md` dosyalarını oluşturun (klasör adlarında Türkçe karakter ve boşluk kullanmayın), şablonu yapıştırıp doldurun.
 3. Bu sayfadaki **📚 Dersler** tablosuna bir satır ekleyin.
 
 </details>
