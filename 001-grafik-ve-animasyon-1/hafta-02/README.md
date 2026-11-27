@@ -12,7 +12,7 @@
 > 📄 **Bu haftanın ders kitabı:** [Bolum-02-Kompozisyon-Ilkeleri-ve-Canvaya-Giris.pdf](Bolum-02-Kompozisyon-Ilkeleri-ve-Canvaya-Giris.pdf) (2. Bölüm). Tıkla, oku, indir.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [📖 Konular](#konular) · [🎓 Hedefler](#hedefler) · [🎯 Görev](#gorev) · [📄 PDF](Bolum-02-Kompozisyon-Ilkeleri-ve-Canvaya-Giris.pdf)
+**Hızlı erişim:** [📖 Konular](#konular) · [🎓 Hedefler](#hedefler) · [🧑‍🏫 Derste birlikte](#derste) · [🎯 Görev](#gorev) · [📄 PDF](Bolum-02-Kompozisyon-Ilkeleri-ve-Canvaya-Giris.pdf)
 
 ---
 <a id="konular"></a>
@@ -55,6 +55,15 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 - Kompozisyon ilkelerini Canva araçlarıyla bir tasarımda uygulamak
 
 [⬆️ Başa dön](#icindekiler)
+
+---
+<a id="derste"></a>
+## 🧑‍🏫 Derste birlikte: Canva'da İlk Tasarımımız
+
+> [!NOTE]
+> Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
+>
+> ### 👉 [DERSTE-BIRLIKTE.md](DERSTE-BIRLIKTE.md)
 
 ---
 <a id="gorev"></a>

@@ -12,7 +12,7 @@
 > 📄 **Bu haftanın ders kitabı:** [Bolum-11-Kisa-Video-Tasarimi.pdf](Bolum-11-Kisa-Video-Tasarimi.pdf) (11. Bölüm). Tıkla, oku, indir.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [📖 Konular](#konular) · [🎓 Hedefler](#hedefler) · [🎯 Görev](#gorev) · [⭐ Puanlama](#puanlama) · [📄 PDF](Bolum-11-Kisa-Video-Tasarimi.pdf)
+**Hızlı erişim:** [📖 Konular](#konular) · [🎓 Hedefler](#hedefler) · [🧑‍🏫 Derste birlikte](#derste) · [🎯 Görev](#gorev) · [⭐ Puanlama](#puanlama) · [📄 PDF](Bolum-11-Kisa-Video-Tasarimi.pdf)
 
 ---
 <a id="konular"></a>
@@ -43,6 +43,15 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 - Canva video editöründe videoları kırpmak, bölmek, sıralamak; müzik, yazı ve altyazı eklemek ve MP4 olarak indirmek
 
 [⬆️ Başa dön](#icindekiler)
+
+---
+<a id="derste"></a>
+## 🧑‍🏫 Derste birlikte: Korkut Kahve Reels'i
+
+> [!NOTE]
+> Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
+>
+> ### 👉 [DERSTE-BIRLIKTE.md](DERSTE-BIRLIKTE.md)
 
 ---
 <a id="gorev"></a>

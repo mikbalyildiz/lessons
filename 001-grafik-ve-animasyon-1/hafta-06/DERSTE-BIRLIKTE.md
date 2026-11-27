@@ -28,6 +28,21 @@ Korkut Kahve'nin Instagram hesabı için beş kartlık bir karusel hazırlıyoru
 > Asıl tasarımda herhangi bir karttaki turuncu öğeyi seçin, renk panelinden turuncuyu yeşile çevirin ve Tümünü değiştir'e tıklayın. Beş karttaki bütün turuncu öğeler aynı anda yeşil olur. Renkleri rastgele değil bir paletten seçtiğiniz ve kartları çoğaltarak ürettiğiniz için tasarımınız tek hamlede yenilenebilir. Büyük markaların yüzlerce gönderisini tutarlı tutabilmesinin sırrı budur. Denemeden sonra Ctrl + Z ile geri alın.
 
 ---
+## ⭐ Değerlendirme kriterleri
+
+| Ölçüt | Puan | |
+|---|:---:|---|
+| Renk uyumu ve 60-30-10 kullanımı | **25** | `█████░░░░░░░░░░░░░░░` |
+| Görsel tutarlılık (palet, yazı tipi, düzen her kartta aynı) | **25** | `█████░░░░░░░░░░░░░░░` |
+| Karusel kurgusu (merak uyandıran kapak, kart başına tek fikir, eylem çağrısı) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Okunabilirlik (telefon ekranında, siyah-beyaz testinde) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Doğru ölçüler ve eksiksiz teslim | **10** | `██░░░░░░░░░░░░░░░░░░` |
+| **Toplam** | **100** | |
+
+> [!TIP]
+> Derste yaptığın uygulama, **Kendin Dene** ödevinde bu ölçütlerle puanlanacak işin provasıdır. Adımları yaparken bu tabloya göz at.
+
+---
 <div align="center">
 
 [📘 6. Hafta sayfası](README.md) &nbsp;·&nbsp; [🎯 Kendin Dene görevi](README.md#gorev) &nbsp;·&nbsp; [🏠 Ders sayfası](../)

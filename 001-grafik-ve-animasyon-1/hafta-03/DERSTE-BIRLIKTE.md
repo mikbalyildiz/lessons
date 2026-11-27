@@ -33,6 +33,22 @@ Bayburt'ta açılacak hayalî bir kafe için birleşik logo tasarlıyoruz: bir k
 > İndirdiğiniz PDF'i açıp sonuna kadar yakınlaştırın: Fincanın kenarları ve yazılar jilet gibi keskin kalır, çünkü Canva'nın şekilleri ve yazıları vektördür. Şimdi aynı logoyu PNG'den açıp büyütün: Kenarlar bulanıklaşır. 1. Bölümde öğrendiğimiz raster–vektör farkı, bir logonun neden PDF/SVG olarak saklanması gerektiğinin cevabıdır. Ayrıca hazır fotoğraf veya karmaşık bir ikon yerine temel şekiller kullandığımız için logonuz üç testi de rahatça geçer.
 
 ---
+## ⭐ Değerlendirme kriterleri
+
+| Ölçüt | Puan | |
+|---|:---:|---|
+| Sadelik ve özgünlük (hazır ikon/şablon yok) | **25** | `█████░░░░░░░░░░░░░░░` |
+| Markaya uygunluk (marka kartıyla uyum) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Üç testi geçme (küçültme, tek renk, ters) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Renk ve yazı tipi seçimi | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Dört versiyonun eksiksiz teslimi | **10** | `██░░░░░░░░░░░░░░░░░░` |
+| Eskizler ve marka kartı | **10** | `██░░░░░░░░░░░░░░░░░░` |
+| **Toplam** | **100** | |
+
+> [!TIP]
+> Derste yaptığın uygulama, **Kendin Dene** ödevinde bu ölçütlerle puanlanacak işin provasıdır. Adımları yaparken bu tabloya göz at.
+
+---
 <div align="center">
 
 [📘 3. Hafta sayfası](README.md) &nbsp;·&nbsp; [🎯 Kendin Dene görevi](README.md#gorev) &nbsp;·&nbsp; [🏠 Ders sayfası](../)

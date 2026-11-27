@@ -12,7 +12,7 @@
 > 📄 **Bu haftanın ders kitabı:** [Bolum-10-Animasyonun-Temelleri.pdf](Bolum-10-Animasyonun-Temelleri.pdf) (10. Bölüm). Tıkla, oku, indir.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [📖 Konular](#konular) · [🎓 Hedefler](#hedefler) · [🎯 Görev](#gorev) · [⭐ Puanlama](#puanlama) · [📄 PDF](Bolum-10-Animasyonun-Temelleri.pdf)
+**Hızlı erişim:** [📖 Konular](#konular) · [🎓 Hedefler](#hedefler) · [🧑‍🏫 Derste birlikte](#derste) · [🎯 Görev](#gorev) · [⭐ Puanlama](#puanlama) · [📄 PDF](Bolum-10-Animasyonun-Temelleri.pdf)
 
 ---
 <a id="konular"></a>
@@ -42,6 +42,15 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 - Canva'da öğe animasyonu, sayfa animasyonu, süre ve sayfa geçişi kullanarak animasyonlu bir gönderi hazırlamak
 
 [⬆️ Başa dön](#icindekiler)
+
+---
+<a id="derste"></a>
+## 🧑‍🏫 Derste birlikte: Animasyonlu Açılış Gönderisi
+
+> [!NOTE]
+> Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
+>
+> ### 👉 [DERSTE-BIRLIKTE.md](DERSTE-BIRLIKTE.md)
 
 ---
 <a id="gorev"></a>

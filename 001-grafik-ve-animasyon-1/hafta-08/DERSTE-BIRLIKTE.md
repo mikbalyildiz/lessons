@@ -28,6 +28,21 @@ Korkut Kahve için A4, üç kırımlı, çift yüzlü bir tanıtım broşürü h
 > Maketi katladığınızda ön kapağın arkada, arka kapağın içeride çıktığını görürseniz panel sırası yanlıştır; ekranda saatlerce bakıp fark edemeyeceğiniz bu hata elinizde bir saniyede ortaya çıkar. Katlanan bir panelde ikiye bölünmüş bir başlık veya kırımın tam ortasına denk gelmiş bir yüz de aynı şekilde hemen fark edilir. Profesyoneller bu yüzden matbaaya göndermeden önce mutlaka maket yapar.
 
 ---
+## ⭐ Değerlendirme kriterleri
+
+| Ölçüt | Puan | |
+|---|:---:|---|
+| Doğru panel sırası ve maket | **25** | `█████░░░░░░░░░░░░░░░` |
+| Kırım çizgisi, güvenli alan ve baskı kuralları | **20** | `████░░░░░░░░░░░░░░░░` |
+| İçerik düzeni (panel başına tek konu, kısa metin, madde işaretleri) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Metin–görsel dengesi ve hiyerarşi | **20** | `████░░░░░░░░░░░░░░░░` |
+| Kurumsal kimlikle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
+| **Toplam** | **100** | |
+
+> [!TIP]
+> Derste yaptığın uygulama, **Kendin Dene** ödevinde bu ölçütlerle puanlanacak işin provasıdır. Adımları yaparken bu tabloya göz at.
+
+---
 <div align="center">
 
 [📘 8. Hafta sayfası](README.md) &nbsp;·&nbsp; [🎯 Kendin Dene görevi](README.md#gorev) &nbsp;·&nbsp; [🏠 Ders sayfası](../)

@@ -29,6 +29,21 @@ Korkut Kahve'nin açılış günü için A4 bir afiş hazırlıyoruz. Logodaki r
 > Afişin bir kopyasını oluşturun ve bütün metinleri aynı yazı tipi ve aynı boyuta (örneğin Montserrat 20 pt) getirin. İki afişi yan yana koyup uzaklık testini tekrarlayın. Kopyada göz nereye bakacağını bilemez ve afiş bir duyuru metnine dönüşür. Bilgiler, renkler, fotoğraf aynı; afişi afiş yapan şey tipografi ve hiyerarşidir.
 
 ---
+## ⭐ Değerlendirme kriterleri
+
+| Ölçüt | Puan | |
+|---|:---:|---|
+| Hiyerarşi ve uzaklık testi (3 saniyede anlaşılıyor mu?) | **25** | `█████░░░░░░░░░░░░░░░` |
+| Tipografi (en fazla 2 yazı karakteri, uyum, Türkçe karakter, aralıklar) | **25** | `█████░░░░░░░░░░░░░░░` |
+| Kompozisyon (ızgara, hizalama, Z deseni, beyaz alan) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Kurumsal kimlikle tutarlılık (logo, renk, yazı tipi) | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Baskı kuralları ve eksiksiz teslim | **15** | `███░░░░░░░░░░░░░░░░░` |
+| **Toplam** | **100** | |
+
+> [!TIP]
+> Derste yaptığın uygulama, **Kendin Dene** ödevinde bu ölçütlerle puanlanacak işin provasıdır. Adımları yaparken bu tabloya göz at.
+
+---
 <div align="center">
 
 [📘 5. Hafta sayfası](README.md) &nbsp;·&nbsp; [🎯 Kendin Dene görevi](README.md#gorev) &nbsp;·&nbsp; [🏠 Ders sayfası](../)

@@ -35,6 +35,21 @@ Korkut Kahve'nin ilk kış sezonunu özetleyen A4 bir infografik hazırlıyoruz.
 > Çizgi grafiğin bir kopyasını pasta grafiğe çevirin (grafiği seçip araç çubuğundan grafik türünü değiştirin): Kasım, Aralık, Ocak... birer dilim olur ve "satışlar arttı" mesajı tamamen kaybolur; pasta grafik zamanı gösteremez. Sonra pasta grafiği sütun grafiğe çevirin: Bu kez çalışır ama "payı ne kadar" duygusu zayıflar. Veriyi doğru görselleştirmek, doğru grafiği seçmekle başlar.
 
 ---
+## ⭐ Değerlendirme kriterleri
+
+| Ölçüt | Puan | |
+|---|:---:|---|
+| Doğru grafik türü ve dürüst gösterim | **25** | `█████░░░░░░░░░░░░░░░` |
+| Tek ana mesaj ve akış | **20** | `████░░░░░░░░░░░░░░░░` |
+| Büyük rakam, hiyerarşi ve okunabilirlik | **20** | `████░░░░░░░░░░░░░░░░` |
+| İkon ve renk tutarlılığı | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Gerçek veri ve kaynak gösterimi | **20** | `████░░░░░░░░░░░░░░░░` |
+| **Toplam** | **100** | |
+
+> [!TIP]
+> Derste yaptığın uygulama, **Kendin Dene** ödevinde bu ölçütlerle puanlanacak işin provasıdır. Adımları yaparken bu tabloya göz at.
+
+---
 <div align="center">
 
 [📘 9. Hafta sayfası](README.md) &nbsp;·&nbsp; [🎯 Kendin Dene görevi](README.md#gorev) &nbsp;·&nbsp; [🏠 Ders sayfası](../)

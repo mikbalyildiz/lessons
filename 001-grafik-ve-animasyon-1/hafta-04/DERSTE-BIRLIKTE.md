@@ -29,6 +29,21 @@
 > Arka yüzün kopyasını alın ve zemin rengini arka plan yerine sayfaya tam oturan bir dikdörtgenle verin, dikdörtgeni kesim çizgisinde bitirin. PDF Baskı olarak indirip iki PDF'i karşılaştırın: İlkinde renk kırpma işaretlerinin dışına taşar, ikincisinde tam kenarda biter. İkinci kartvizit matbaadan büyük ihtimalle bir kenarı beyaz şeritli dönecektir.
 
 ---
+## ⭐ Değerlendirme kriterleri
+
+| Ölçüt | Puan | |
+|---|:---:|---|
+| Baskı kuralları (ölçü, taşma payı, güvenli alan, PDF Baskı) | **30** | `██████░░░░░░░░░░░░░░` |
+| Hiyerarşi ve okunabilirlik | **20** | `████░░░░░░░░░░░░░░░░` |
+| Logo ve renklerle tutarlılık (kurumsal kimlik) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Hizalama, yakınlık ve beyaz alan | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Çalışan QR kod ve doğru bilgiler | **15** | `███░░░░░░░░░░░░░░░░░` |
+| **Toplam** | **100** | |
+
+> [!TIP]
+> Derste yaptığın uygulama, **Kendin Dene** ödevinde bu ölçütlerle puanlanacak işin provasıdır. Adımları yaparken bu tabloya göz at.
+
+---
 <div align="center">
 
 [📘 4. Hafta sayfası](README.md) &nbsp;·&nbsp; [🎯 Kendin Dene görevi](README.md#gorev) &nbsp;·&nbsp; [🏠 Ders sayfası](../)

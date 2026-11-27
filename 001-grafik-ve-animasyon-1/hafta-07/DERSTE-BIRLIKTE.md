@@ -28,6 +28,22 @@ Korkut Kahve için bir Bayburt manzarasını ve bir kahve fincanı fotoğrafın�
 > Fincan fotoğrafının sıcaklık ayarını geri alın (sıfırlayın) ve hikâyeye tekrar bakın: Fincan bir anda manzaradan kopar, sanki üstüne yapıştırılmış gibi durur. Sonra ayarı geri getirin: Fincan yeniden sahnenin parçası olur. Montajı inandırıcı yapan şey pahalı bir program değil, parçaların aynı ışık ve renk tonunu paylaşmasıdır.
 
 ---
+## ⭐ Değerlendirme kriterleri
+
+| Ölçüt | Puan | |
+|---|:---:|---|
+| Montajın inandırıcılığı (ışık, renk, ölçek, gölge) | **25** | `█████░░░░░░░░░░░░░░░` |
+| Maskeleme ve fotoğraf düzenleme (kırpma, ayarlar) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Okunabilirlik ve güvenli bölge | **20** | `████░░░░░░░░░░░░░░░░` |
+| Kurumsal kimlikle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Yasal görsel kullanımı ve kaynak listesi | **10** | `██░░░░░░░░░░░░░░░░░░` |
+| Fotoğraf seçimi (netlik, çözünürlük, konu) | **10** | `██░░░░░░░░░░░░░░░░░░` |
+| **Toplam** | **100** | |
+
+> [!TIP]
+> Derste yaptığın uygulama, **Kendin Dene** ödevinde bu ölçütlerle puanlanacak işin provasıdır. Adımları yaparken bu tabloya göz at.
+
+---
 <div align="center">
 
 [📘 7. Hafta sayfası](README.md) &nbsp;·&nbsp; [🎯 Kendin Dene görevi](README.md#gorev) &nbsp;·&nbsp; [🏠 Ders sayfası](../)
