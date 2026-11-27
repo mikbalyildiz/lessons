@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Ders sayfası](../) &nbsp;·&nbsp; [2. Hafta ➡️](../hafta-02-proje-adi/)
+[🏠 Ders sayfası](../) &nbsp;·&nbsp; [2. Hafta ➡️](../hafta-02/)
 
 </div>
 

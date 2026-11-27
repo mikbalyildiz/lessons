@@ -1,6 +1,6 @@
 <div align="center">
 
-[⬅️ 9. Hafta](../hafta-09-gercek-veriyle-infografik/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [11. Hafta ➡️](../hafta-11-kisa-video-tasarimi/)
+[⬅️ 9. Hafta](../hafta-09/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [11. Hafta ➡️](../hafta-11/)
 
 </div>
 
@@ -16,6 +16,6 @@ Hareket ilkeleri, GIF ve MP4, Canva'da animasyon. Uygulama: animasyonlu açılı
 ---
 <div align="center">
 
-[⬅️ 9. Hafta](../hafta-09-gercek-veriyle-infografik/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [11. Hafta ➡️](../hafta-11-kisa-video-tasarimi/)
+[⬅️ 9. Hafta](../hafta-09/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [11. Hafta ➡️](../hafta-11/)
 
 </div>

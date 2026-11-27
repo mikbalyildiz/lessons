@@ -1,6 +1,6 @@
 <div align="center">
 
-[⬅️ 13. Hafta](../hafta-13-donem-projesi-atolyesi/) &nbsp;·&nbsp; [🏠 Ders sayfası](../)
+[⬅️ 13. Hafta](../hafta-13/) &nbsp;·&nbsp; [🏠 Ders sayfası](../)
 
 </div>
 
@@ -14,6 +14,6 @@ Kendi markanın 7 haftalık yolculuğunu sun
 ---
 <div align="center">
 
-[⬅️ 13. Hafta](../hafta-13-donem-projesi-atolyesi/) &nbsp;·&nbsp; [🏠 Ders sayfası](../)
+[⬅️ 13. Hafta](../hafta-13/) &nbsp;·&nbsp; [🏠 Ders sayfası](../)
 
 </div>

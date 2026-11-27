@@ -1,6 +1,6 @@
 <div align="center">
 
-[⬅️ 1. Hafta](../hafta-01-dijital-goruntunun-temelleri/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [3. Hafta ➡️](../hafta-03-markanin-logosu/)
+[⬅️ 1. Hafta](../hafta-01/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [3. Hafta ➡️](../hafta-03/)
 
 </div>
 
@@ -16,6 +16,6 @@ Denge, hizalama, kontrast, hiyerarşi, beyaz alan. Canva hesabı ve düzenleyici
 ---
 <div align="center">
 
-[⬅️ 1. Hafta](../hafta-01-dijital-goruntunun-temelleri/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [3. Hafta ➡️](../hafta-03-markanin-logosu/)
+[⬅️ 1. Hafta](../hafta-01/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [3. Hafta ➡️](../hafta-03/)
 
 </div>

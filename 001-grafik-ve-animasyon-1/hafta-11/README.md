@@ -1,6 +1,6 @@
 <div align="center">
 
-[⬅️ 10. Hafta](../hafta-10-animasyonun-temelleri/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [12. Hafta ➡️](../hafta-12-donem-projesi-atolyesi/)
+[⬅️ 10. Hafta](../hafta-10/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [12. Hafta ➡️](../hafta-12/)
 
 </div>
 
@@ -16,6 +16,6 @@ Kurgu, telefonla çekim, ses, altyazı ve güvenli bölge. Uygulama: tanıtım v
 ---
 <div align="center">
 
-[⬅️ 10. Hafta](../hafta-10-animasyonun-temelleri/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [12. Hafta ➡️](../hafta-12-donem-projesi-atolyesi/)
+[⬅️ 10. Hafta](../hafta-10/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [12. Hafta ➡️](../hafta-12/)
 
 </div>

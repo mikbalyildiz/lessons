@@ -1,6 +1,6 @@
 <div align="center">
 
-[⬅️ 2. Hafta](../hafta-02-kompozisyon-ilkeleri-ve-canva-ya-giris/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [4. Hafta ➡️](../hafta-04-markanin-kartviziti/)
+[⬅️ 2. Hafta](../hafta-02/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [4. Hafta ➡️](../hafta-04/)
 
 </div>
 
@@ -102,6 +102,6 @@ Dosya adı örneği: `ogrenciNo_AdSoyad_hafta03_logo.pdf`
 ---
 <div align="center">
 
-[⬅️ 2. Hafta](../hafta-02-kompozisyon-ilkeleri-ve-canva-ya-giris/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [4. Hafta ➡️](../hafta-04-markanin-kartviziti/)
+[⬅️ 2. Hafta](../hafta-02/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [4. Hafta ➡️](../hafta-04/)
 
 </div>

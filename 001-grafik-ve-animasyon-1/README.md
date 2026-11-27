@@ -21,20 +21,20 @@ Haftana tıkla, o haftanın sayfası açılsın. 👇
 
 | Hafta | Konu | Proje | |
 |:---:|---|---|:---:|
-| 1 | 🧪 [Dijital Görüntünün Temelleri](hafta-01-dijital-goruntunun-temelleri/) | — | [➡️ Aç](hafta-01-dijital-goruntunun-temelleri/) |
-| 2 | 🧪 [Kompozisyon İlkeleri ve Canva'ya Giriş](hafta-02-kompozisyon-ilkeleri-ve-canva-ya-giris/) | — | [➡️ Aç](hafta-02-kompozisyon-ilkeleri-ve-canva-ya-giris/) |
-| **3** | Logo Tasarımı | ✒️ **[Markanın Logosu](hafta-03-markanin-logosu/)** | [➡️ Aç](hafta-03-markanin-logosu/) |
-| **4** | Kartvizit ve Basılı Tasarım | 🪪 **[Markanın Kartviziti](hafta-04-markanin-kartviziti/)** | [➡️ Aç](hafta-04-markanin-kartviziti/) |
-| **5** | Afiş Tasarımı ve Tipografi | 📣 **[Markanın Afişi](hafta-05-markanin-afisi/)** | [➡️ Aç](hafta-05-markanin-afisi/) |
-| **6** | Renk ve Sosyal Medya Tasarımı | 📱 **[Sosyal Medya Seti](hafta-06-sosyal-medya-seti/)** | [➡️ Aç](hafta-06-sosyal-medya-seti/) |
-| **7** | Fotoğrafla Çalışma ve Hikâye Tasarımı | 📸 **[Montajlı Hikâye](hafta-07-montajli-hikaye/)** | [➡️ Aç](hafta-07-montajli-hikaye/) |
-| **8** | Broşür Tasarımı | 📰 **[Tanıtım Broşürü](hafta-08-tanitim-brosuru/)** | [➡️ Aç](hafta-08-tanitim-brosuru/) |
-| **9** | İnfografik Tasarımı | 📊 **[Gerçek Veriyle İnfografik](hafta-09-gercek-veriyle-infografik/)** | [➡️ Aç](hafta-09-gercek-veriyle-infografik/) |
-| 10 | 📖 [Animasyonun Temelleri](hafta-10-animasyonun-temelleri/) | — | [➡️ Aç](hafta-10-animasyonun-temelleri/) |
-| 11 | 📖 [Kısa Video Tasarımı](hafta-11-kisa-video-tasarimi/) | — | [➡️ Aç](hafta-11-kisa-video-tasarimi/) |
-| 12 | 📖 [Dönem Projesi Atölyesi](hafta-12-donem-projesi-atolyesi/) | — | [➡️ Aç](hafta-12-donem-projesi-atolyesi/) |
-| 13 | 📖 [Dönem Projesi Atölyesi](hafta-13-donem-projesi-atolyesi/) | — | [➡️ Aç](hafta-13-donem-projesi-atolyesi/) |
-| 14 | 🎤 [Portfolyo Sunumları](hafta-14-portfolyo-sunumlari/) | — | [➡️ Aç](hafta-14-portfolyo-sunumlari/) |
+| 1 | 🧪 [Dijital Görüntünün Temelleri](hafta-01/) | — | [➡️ Aç](hafta-01/) |
+| 2 | 🧪 [Kompozisyon İlkeleri ve Canva'ya Giriş](hafta-02/) | — | [➡️ Aç](hafta-02/) |
+| **3** | Logo Tasarımı | ✒️ **[Markanın Logosu](hafta-03/)** | [➡️ Aç](hafta-03/) |
+| **4** | Kartvizit ve Basılı Tasarım | 🪪 **[Markanın Kartviziti](hafta-04/)** | [➡️ Aç](hafta-04/) |
+| **5** | Afiş Tasarımı ve Tipografi | 📣 **[Markanın Afişi](hafta-05/)** | [➡️ Aç](hafta-05/) |
+| **6** | Renk ve Sosyal Medya Tasarımı | 📱 **[Sosyal Medya Seti](hafta-06/)** | [➡️ Aç](hafta-06/) |
+| **7** | Fotoğrafla Çalışma ve Hikâye Tasarımı | 📸 **[Montajlı Hikâye](hafta-07/)** | [➡️ Aç](hafta-07/) |
+| **8** | Broşür Tasarımı | 📰 **[Tanıtım Broşürü](hafta-08/)** | [➡️ Aç](hafta-08/) |
+| **9** | İnfografik Tasarımı | 📊 **[Gerçek Veriyle İnfografik](hafta-09/)** | [➡️ Aç](hafta-09/) |
+| 10 | 📖 [Animasyonun Temelleri](hafta-10/) | — | [➡️ Aç](hafta-10/) |
+| 11 | 📖 [Kısa Video Tasarımı](hafta-11/) | — | [➡️ Aç](hafta-11/) |
+| 12 | 📖 [Dönem Projesi Atölyesi](hafta-12/) | — | [➡️ Aç](hafta-12/) |
+| 13 | 📖 [Dönem Projesi Atölyesi](hafta-13/) | — | [➡️ Aç](hafta-13/) |
+| 14 | 🎤 [Portfolyo Sunumları](hafta-14/) | — | [➡️ Aç](hafta-14/) |
 
 ---
 <a id="teslim-kurallari"></a>

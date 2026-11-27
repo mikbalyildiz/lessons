@@ -1,6 +1,6 @@
 <div align="center">
 
-[⬅️ 6. Hafta](../hafta-06-sosyal-medya-seti/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [8. Hafta ➡️](../hafta-08-tanitim-brosuru/)
+[⬅️ 6. Hafta](../hafta-06/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [8. Hafta ➡️](../hafta-08/)
 
 </div>
 
@@ -102,6 +102,6 @@ Dosya adı örneği: `ogrenciNo_AdSoyad_hafta07_hikaye.pdf`
 ---
 <div align="center">
 
-[⬅️ 6. Hafta](../hafta-06-sosyal-medya-seti/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [8. Hafta ➡️](../hafta-08-tanitim-brosuru/)
+[⬅️ 6. Hafta](../hafta-06/) &nbsp;·&nbsp; [🏠 Ders sayfası](../) &nbsp;·&nbsp; [8. Hafta ➡️](../hafta-08/)
 
 </div>

@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Ders sayfası](../) &nbsp;·&nbsp; [2. Hafta ➡️](../hafta-02-kompozisyon-ilkeleri-ve-canva-ya-giris/)
+[🏠 Ders sayfası](../) &nbsp;·&nbsp; [2. Hafta ➡️](../hafta-02/)
 
 </div>
 
@@ -16,6 +16,6 @@ Piksel, çözünürlük, raster ve vektör, dosya formatları. Laboratuvar: Büy
 ---
 <div align="center">
 
-[🏠 Ders sayfası](../) &nbsp;·&nbsp; [2. Hafta ➡️](../hafta-02-kompozisyon-ilkeleri-ve-canva-ya-giris/)
+[🏠 Ders sayfası](../) &nbsp;·&nbsp; [2. Hafta ➡️](../hafta-02/)
 
 </div>

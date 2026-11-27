@@ -18,7 +18,7 @@ Haftana tıkla, o haftanın sayfası açılsın. 👇
 
 | Hafta | Konu | Proje | |
 |:---:|---|---|:---:|
-| **1** | Haftanın konusu | 🚀 **[Proje adı](hafta-01-proje-adi/)** | [➡️ Aç](hafta-01-proje-adi/) |
+| **1** | Haftanın konusu | 🚀 **[Proje adı](hafta-01/)** | [➡️ Aç](hafta-01/) |
 
 ---
 <a id="teslim-kurallari"></a>
