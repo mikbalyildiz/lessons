@@ -23,13 +23,13 @@ Haftana tıkla, o haftanın sayfası açılsın. Her haftanın klasöründe o ha
 |:---:|---|---|:---:|:---:|
 | **1** | 🧪 [Dijital Görüntünün Temelleri](hafta-01/) | Laboratuvar: Büyüt ve Karşılaştır | [📄 PDF](hafta-01/Bolum-01-Dijital-Goruntunun-Temelleri.pdf) | [➡️ Aç](hafta-01/) |
 | **2** | 🧪 [Kompozisyon İlkeleri ve Canva'ya Giriş](hafta-02/) | Laboratuvar: Afiş Dedektifi | [📄 PDF](hafta-02/Bolum-02-Kompozisyon-Ilkeleri-ve-Canvaya-Giris.pdf) | [➡️ Aç](hafta-02/) |
-| **3** | ✒️ [Logo Tasarımı](hafta-03/) | Kendi Markanın Logosu | [📄 PDF](hafta-03/Bolum-03-Logo-Tasarimi.pdf) | [➡️ Aç](hafta-03/) |
-| **4** | 🪪 [Kartvizit ve Basılı Tasarım](hafta-04/) | Kendi Markanın Kartviziti | [📄 PDF](hafta-04/Bolum-04-Kartvizit-ve-Basili-Tasarim.pdf) | [➡️ Aç](hafta-04/) |
-| **5** | 📣 [Afiş Tasarımı ve Tipografi](hafta-05/) | Kendi Markanın Afişi | [📄 PDF](hafta-05/Bolum-05-Afis-Tasarimi-ve-Tipografi.pdf) | [➡️ Aç](hafta-05/) |
-| **6** | 📱 [Renk ve Sosyal Medya Tasarımı](hafta-06/) | Markanın Sosyal Medya Seti | [📄 PDF](hafta-06/Bolum-06-Renk-ve-Sosyal-Medya-Tasarimi.pdf) | [➡️ Aç](hafta-06/) |
-| **7** | 📸 [Fotoğrafla Çalışma ve Hikâye Tasarımı](hafta-07/) | Markanın Montajlı Hikâyesi | [📄 PDF](hafta-07/Bolum-07-Fotografla-Calisma-ve-Hikaye-Tasarimi.pdf) | [➡️ Aç](hafta-07/) |
-| **8** | 📰 [Broşür Tasarımı](hafta-08/) | Markanın Tanıtım Broşürü | [📄 PDF](hafta-08/Bolum-08-Brosur-Tasarimi.pdf) | [➡️ Aç](hafta-08/) |
-| **9** | 📊 [İnfografik Tasarımı](hafta-09/) | Gerçek Veriyle İnfografik | [📄 PDF](hafta-09/Bolum-09-Infografik-Tasarimi.pdf) | [➡️ Aç](hafta-09/) |
+| **3** | ✒️ [Logo Tasarımı](hafta-03/) | Kendi Markanın Logosu<br>🧑‍🏫 [Derste birlikte](hafta-03/DERSTE-BIRLIKTE.md) | [📄 PDF](hafta-03/Bolum-03-Logo-Tasarimi.pdf) | [➡️ Aç](hafta-03/) |
+| **4** | 🪪 [Kartvizit ve Basılı Tasarım](hafta-04/) | Kendi Markanın Kartviziti<br>🧑‍🏫 [Derste birlikte](hafta-04/DERSTE-BIRLIKTE.md) | [📄 PDF](hafta-04/Bolum-04-Kartvizit-ve-Basili-Tasarim.pdf) | [➡️ Aç](hafta-04/) |
+| **5** | 📣 [Afiş Tasarımı ve Tipografi](hafta-05/) | Kendi Markanın Afişi<br>🧑‍🏫 [Derste birlikte](hafta-05/DERSTE-BIRLIKTE.md) | [📄 PDF](hafta-05/Bolum-05-Afis-Tasarimi-ve-Tipografi.pdf) | [➡️ Aç](hafta-05/) |
+| **6** | 📱 [Renk ve Sosyal Medya Tasarımı](hafta-06/) | Markanın Sosyal Medya Seti<br>🧑‍🏫 [Derste birlikte](hafta-06/DERSTE-BIRLIKTE.md) | [📄 PDF](hafta-06/Bolum-06-Renk-ve-Sosyal-Medya-Tasarimi.pdf) | [➡️ Aç](hafta-06/) |
+| **7** | 📸 [Fotoğrafla Çalışma ve Hikâye Tasarımı](hafta-07/) | Markanın Montajlı Hikâyesi<br>🧑‍🏫 [Derste birlikte](hafta-07/DERSTE-BIRLIKTE.md) | [📄 PDF](hafta-07/Bolum-07-Fotografla-Calisma-ve-Hikaye-Tasarimi.pdf) | [➡️ Aç](hafta-07/) |
+| **8** | 📰 [Broşür Tasarımı](hafta-08/) | Markanın Tanıtım Broşürü<br>🧑‍🏫 [Derste birlikte](hafta-08/DERSTE-BIRLIKTE.md) | [📄 PDF](hafta-08/Bolum-08-Brosur-Tasarimi.pdf) | [➡️ Aç](hafta-08/) |
+| **9** | 📊 [İnfografik Tasarımı](hafta-09/) | Gerçek Veriyle İnfografik<br>🧑‍🏫 [Derste birlikte](hafta-09/DERSTE-BIRLIKTE.md) | [📄 PDF](hafta-09/Bolum-09-Infografik-Tasarimi.pdf) | [➡️ Aç](hafta-09/) |
 | **10** | 🎞️ [Animasyonun Temelleri](hafta-10/) | Markanın Animasyonlu Gönderisi | [📄 PDF](hafta-10/Bolum-10-Animasyonun-Temelleri.pdf) | [➡️ Aç](hafta-10/) |
 | **11** | 🎬 [Kısa Video Tasarımı](hafta-11/) | Markanın Tanıtım Videosu | [📄 PDF](hafta-11/Bolum-11-Kisa-Video-Tasarimi.pdf) | [➡️ Aç](hafta-11/) |
 | **12** | 🛠️ [Dönem Projesi Atölyesi · 1](hafta-12/) | — | — | [➡️ Aç](hafta-12/) |
