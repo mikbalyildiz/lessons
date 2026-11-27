@@ -25,8 +25,8 @@
 | Konu 3 — Temel Fotoğraf Düzenleme | 147 |
 | Konu 4 — Maskeleme ve Fotoğraf Montajı | 149 |
 | Konu 5 — Hikâye Tasarımı | 151 |
-| Konu 6 — Uygulama: "Bayburt'ta Bir Fincan" Hikâyesi | 153 |
-| Kendin Dene — Markanın Montajlı Hikâyesi | 155 |
+| Konu 6 — Uygulama: [🧑‍🏫 Derste birlikte](DERSTE-BIRLIKTE.md) | 153 |
+| Kendin Dene — Öğretici Bilgi Hikâyesi | 155 |
 | Bölümün Özeti — Akılda Kalsın | 156 |
 | Değerlendirme Soruları | 157 |
 
@@ -46,7 +46,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="derste"></a>
-## 🧑‍🏫 Derste birlikte: "Bayburt'ta Bir Fincan" Hikâyesi
+## 🧑‍🏫 Derste birlikte: "RAM Nedir?" Bilgi Hikâyesi
 
 > [!NOTE]
 > Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
@@ -55,20 +55,21 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="gorev"></a>
-## 🎯 Kendin Dene: Markanın Montajlı Hikâyesi
+## 🎯 Kendin Dene: Öğretici Bilgi Hikâyesi
 
-Kendi markanız için en az iki fotoğrafın birleştirildiği bir hikâye tasarlayın. Bu hikâye dönem projesindeki dijital kampanyanın parçası olacak.
+Yazılım, bilgisayar veya donanımla ilgili **öğretici bir bilgi hikâyesi** tasarla ve kendi Instagram hesabında paylaş. Seçilen hikâyeler bölümümüzün **@bayu_bilgisayar** hesabında da paylaşılacak. Hikâyede en az iki fotoğraf birleştirilsin.
 
 ### ✅ Görev şartları
 
 Teslim etmeden önce hepsini işaretle:
 
+- [ ] Konu yazılım, bilgisayar veya donanımla ilgili **öğretici bir bilgi** olsun; bilgi doğru ve kısa anlatılsın.
 - [ ] Ölçü **1080 × 1920 px**; önemli öğeler güvenli bölgede.
 - [ ] En az iki fotoğraf: biri arka plan, biri çerçeveyle maskelenmiş. İki fotoğraf ışık ve renk tonuyla uyumlu olsun.
 - [ ] Kırpma ve en az iki ayar (parlaklık, kontrast, doygunluk, sıcaklık) kullanılmış olsun.
-- [ ] Başlık okunur olsun (saydam şerit, karartma veya sade bölge); markanızın renkleri ve yazı tipleri kullanılsın.
+- [ ] Başlık okunur olsun (saydam şerit, karartma veya sade bölge); serinizin renkleri ve yazı tipleri kullanılsın.
 - [ ] Kullandığınız her fotoğrafın kaynağını yazın (Canva, Pexels, kendi çekimim…).
-- [ ] **PNG** olarak indirin; Canva görüntüleme bağlantısını da teslim edin.
+- [ ] **PNG** olarak indirin; Canva görüntüleme bağlantısını ve (paylaştıysanız) Instagram gönderi bağlantınızı da teslim edin.
 
 > [!IMPORTANT]
 > Teslimden önce tasarımda **taç simgeli (Pro) öğe** kalmadığını kontrol et. Genel kurallar: [📌 Teslim kuralları](../#teslim-kurallari)
@@ -83,7 +84,7 @@ Teslim etmeden önce hepsini işaretle:
 | Montajın inandırıcılığı (ışık, renk, ölçek, gölge) | **25** | `█████░░░░░░░░░░░░░░░` |
 | Maskeleme ve fotoğraf düzenleme (kırpma, ayarlar) | **20** | `████░░░░░░░░░░░░░░░░` |
 | Okunabilirlik ve güvenli bölge | **20** | `████░░░░░░░░░░░░░░░░` |
-| Kurumsal kimlikle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Seri kimliğiyle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
 | Yasal görsel kullanımı ve kaynak listesi | **10** | `██░░░░░░░░░░░░░░░░░░` |
 | Fotoğraf seçimi (netlik, çözünürlük, konu) | **10** | `██░░░░░░░░░░░░░░░░░░` |
 | **Toplam** | **100** | |

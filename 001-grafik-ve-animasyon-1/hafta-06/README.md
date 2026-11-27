@@ -27,8 +27,8 @@
 | Konu 5 — Renk Paleti Kurmak | 126 |
 | Konu 6 — Sosyal Medya Tasarımı | 128 |
 | Konu 7 — Canva'da Renkle Çalışmak | 131 |
-| Konu 8 — Uygulama: Korkut Kahve Karuseli | 133 |
-| Kendin Dene — Markanın Sosyal Medya Seti | 135 |
+| Konu 8 — Uygulama: [🧑‍🏫 Derste birlikte](DERSTE-BIRLIKTE.md) | 133 |
+| Kendin Dene — Öğretici Sosyal Medya Seti | 135 |
 | Bölümün Özeti — Akılda Kalsın | 136 |
 | Değerlendirme Soruları | 138 |
 
@@ -49,7 +49,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="derste"></a>
-## 🧑‍🏫 Derste birlikte: Korkut Kahve Karuseli
+## 🧑‍🏫 Derste birlikte: "Bilgisayarın Beyni, Hafızası, Deposu" Karuseli
 
 > [!NOTE]
 > Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
@@ -58,9 +58,9 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="gorev"></a>
-## 🎯 Kendin Dene: Markanın Sosyal Medya Seti
+## 🎯 Kendin Dene: Öğretici Sosyal Medya Seti
 
-Kendi markanız için bir renk paleti kurun ve onunla bir sosyal medya seti hazırlayın. Bu set, dönem projesindeki dijital kampanyanın ilk parçasıdır.
+Serin için bir renk paleti kur ve onunla **öğretici bir sosyal medya seti** hazırla (ör. *Bit, byte, kilobyte farkı*, *5 adımda ilk web sayfan*, *Ekran kartı ne işe yarar?*). Yayınlanabilecek setler **@bayu_bilgisayar**'da paylaşılacak.
 
 **Paletinizi yazın:** Logonuzdaki renklerden yola çıkarak 3 renk ve 1 nötr renkten oluşan bir palet kurun; hangi renk uyumunu kullandığınızı ve 60-30-10 dağılımını yazın.
 

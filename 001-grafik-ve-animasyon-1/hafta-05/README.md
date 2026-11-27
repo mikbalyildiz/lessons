@@ -25,8 +25,8 @@
 | Konu 3 — Tipografi | 103 |
 | Konu 4 — Okunabilirlik ve Yazı Tipi Eşleştirme | 105 |
 | Konu 5 — Canva'da Metinle Çalışmak | 107 |
-| Konu 6 — Uygulama: Korkut Kahve Açılış Afişi | 108 |
-| Kendin Dene — Kendi Markanın Afişi | 110 |
+| Konu 6 — Uygulama: [🧑‍🏫 Derste birlikte](DERSTE-BIRLIKTE.md) | 108 |
+| Kendin Dene — Öğretici Bilgi Afişi | 110 |
 | Bölümün Özeti — Akılda Kalsın | 111 |
 | Değerlendirme Soruları | 112 |
 
@@ -47,7 +47,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="derste"></a>
-## 🧑‍🏫 Derste birlikte: Korkut Kahve Açılış Afişi
+## 🧑‍🏫 Derste birlikte: "Güçlü Şifre" Bilgi Afişi
 
 > [!NOTE]
 > Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
@@ -56,17 +56,17 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="gorev"></a>
-## 🎯 Kendin Dene: Kendi Markanın Afişi
+## 🎯 Kendin Dene: Öğretici Bilgi Afişi
 
-Kendi markanız için bir etkinlik, kampanya veya açılış afişi tasarlayın. Bu afiş, logo ve kartvizitle birlikte Proje 1'in (basılı tasarım seti) üçüncü parçasıdır.
+Serinin konusuyla ilgili, laboratuvar panosuna asılabilecek ve **@bayu_bilgisayar**'da paylaşılabilecek **öğretici bir bilgi afişi** tasarla (ör. *Güçlü şifre nasıl olur?*, *Bilgisayarın içinde neler var?*, *İlk Python komutun*). İstersen bir bölüm etkinliği (atölye, seminer) afişi de yapabilirsin.
 
 ### ✅ Görev şartları
 
 Teslim etmeden önce hepsini işaretle:
 
 - [ ] Ölçü **A4**; taşma payı ve kenar boşlukları açık, 3 sütunlu kılavuz kurulmuş.
-- [ ] Başlık, görsel, tarih/yer, kısa açıklama, eylem çağrısı ve logo bulunsun; toplam metin **25 kelimeyi** geçmesin.
-- [ ] En fazla 2 yazı karakteri; logonuzdaki renk ve yazı tipiyle tutarlı olsun. Türkçe karakter testi yapılmış olsun.
+- [ ] Başlık, görsel, 2–3 kısa bilgi maddesi (etkinlik afişiyse tarih/yer), eylem çağrısı (ör. *Daha fazlası: @bayu_bilgisayar*) ve seri logosu bulunsun; toplam metin **40 kelimeyi** geçmesin.
+- [ ] En fazla 2 yazı karakteri; seri logonuzdaki renk ve yazı tipiyle tutarlı olsun. Türkçe karakter testi yapılmış olsun.
 - [ ] Metinler üç boyut seviyesinde toplansın; uzaklık testini geçsin.
 - [ ] Görsel olarak ücretsiz fotoğraf, kendi çektiğiniz fotoğraf veya şekillerle yapılmış bir çizim kullanın.
 - [ ] **PDF Baskı** ve **PNG** olarak indirin; Canva görüntüleme bağlantısını da teslim edin.
@@ -84,7 +84,7 @@ Teslim etmeden önce hepsini işaretle:
 | Hiyerarşi ve uzaklık testi (3 saniyede anlaşılıyor mu?) | **25** | `█████░░░░░░░░░░░░░░░` |
 | Tipografi (en fazla 2 yazı karakteri, uyum, Türkçe karakter, aralıklar) | **25** | `█████░░░░░░░░░░░░░░░` |
 | Kompozisyon (ızgara, hizalama, Z deseni, beyaz alan) | **20** | `████░░░░░░░░░░░░░░░░` |
-| Kurumsal kimlikle tutarlılık (logo, renk, yazı tipi) | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Seri kimliğiyle tutarlılık (logo, renk, yazı tipi) | **15** | `███░░░░░░░░░░░░░░░░░` |
 | Baskı kuralları ve eksiksiz teslim | **15** | `███░░░░░░░░░░░░░░░░░` |
 | **Toplam** | **100** | |
 

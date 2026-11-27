@@ -24,8 +24,8 @@
 | Konu 2 — İyi Bir Hareketin İlkeleri | 198 |
 | Konu 3 — GIF, MP4 ve Sosyal Medyada Hareket | 200 |
 | Konu 4 — Canva'da Animasyon | 202 |
-| Konu 5 — Uygulama: Animasyonlu Açılış Gönderisi | 204 |
-| Kendin Dene — Markanın Animasyonlu Gönderisi | 206 |
+| Konu 5 — Uygulama: [🧑‍🏫 Derste birlikte](DERSTE-BIRLIKTE.md) | 204 |
+| Kendin Dene — Animasyonlu Bilgi Gönderisi | 206 |
 | Bölümün Özeti — Akılda Kalsın | 207 |
 | Değerlendirme Soruları | 208 |
 
@@ -45,7 +45,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="derste"></a>
-## 🧑‍🏫 Derste birlikte: Animasyonlu Açılış Gönderisi
+## 🧑‍🏫 Derste birlikte: "Biliyor muydun? 1 Byte = 8 Bit" Animasyonu
 
 > [!NOTE]
 > Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
@@ -54,9 +54,9 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="gorev"></a>
-## 🎯 Kendin Dene: Markanın Animasyonlu Gönderisi
+## 🎯 Kendin Dene: Animasyonlu Bilgi Gönderisi
 
-Kendi markanız için 5–8 saniyelik animasyonlu bir sosyal medya gönderisi hazırlayın. Bu gönderi dönem projesindeki dijital kampanyanın parçası olacak.
+Serinin konusuyla ilgili 5–8 saniyelik **animasyonlu bir bilgi gönderisi** hazırla (ör. *Biliyor muydun?* formatında kısa bir bilgi). Yayınlanabilecek olanlar **@bayu_bilgisayar**'da paylaşılacak.
 
 ### ✅ Görev şartları
 
@@ -82,7 +82,7 @@ Teslim etmeden önce hepsini işaretle:
 | Sahneleme ve zamanlama (sıra, hız, süre) | **30** | `██████░░░░░░░░░░░░░░` |
 | Hareketin ölçülü kullanımı (en fazla iki efekt, erişilebilirlik) | **20** | `████░░░░░░░░░░░░░░░░` |
 | İlk saniyede dikkat ve son karenin anlaşılırlığı | **20** | `████░░░░░░░░░░░░░░░░` |
-| Kurumsal kimlikle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Seri kimliğiyle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
 | Doğru format, ölçü ve eksiksiz teslim | **15** | `███░░░░░░░░░░░░░░░░░` |
 | **Toplam** | **100** | |
 

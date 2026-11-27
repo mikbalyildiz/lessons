@@ -4,34 +4,41 @@
 
 </div>
 
-# 🧑‍🏫 Derste birlikte: Animasyonlu Açılış Gönderisi
+
+# 🧑‍🏫 Derste birlikte: "Biliyor muydun? 1 Byte = 8 Bit" Animasyonu
 
 > [!NOTE]
-> Bu uygulamayı **derste Canva'da hep birlikte** yapıyoruz. Bilgisayarının başında adım adım takip et; teslim edilecek ödev [hafta sayfasındaki **Kendin Dene görevidir**](README.md#gorev).
+> Bu uygulamayı **derste Canva'da hep birlikte** yapıyoruz. Bilgisayarının başında adım adım takip et; teslim edilecek ödev [hafta sayfasındaki **Kendin Dene** görevidir](README.md#gorev).
 
-Korkut Kahve'nin açılışını duyuran, yaklaşık 6 saniyelik animasyonlu bir Instagram gönderisi hazırlıyoruz. Önce tek sayfada öğe animasyonlarıyla sahneleme yapacak, sonra üç sayfalık bir geri sayım ekleyeceğiz.
+@bayu_bilgisayar için yaklaşık 6 saniyelik, öğretici bir animasyonlu gönderi hazırlıyoruz. Önce tek sayfada öğe animasyonlarıyla sahneleme yapacak, sonra iki sayfalık bir giriş ekleyeceğiz.
+
+> [!TIP]
+> 🎨 **Bu uygulamanın renkleri:** lacivert `#1F2A44` · mavi `#3B82F6` · sarı `#FFD43B` · açık gri `#F1F5F9`
 
 ### 🧭 Adım adım
 
 
 **A. Tek Sayfada Sahneleme**
 
-- [ ] **1. Tasarımı açın** · Özel boyut 1080 × 1350 px açın, adını animasyon_acilis yapın. Arka planı krem yapın. 5. Bölümdeki afişten veya 6. Bölümdeki karuselden başlık, fincan ve logo öğelerini kopyalayıp yapıştırabilirsiniz.
-- [ ] **2. Öğeleri yerleştirin** · Sayfanın üstüne kahve renkli AÇILIŞ başlığı, ortasına fincan (logo simgesi veya fotoğraf), altına 1 Kasım • 10.00 ve en alta turuncu İlk kahve bizden! butonunu koyun. Önce animasyonsuz hâlinin iyi bir tasarım olduğundan emin olun; son kare tek başına anlaşılmalı.
-- [ ] **3. Başlığa animasyon verin** · Başlığı seçip araç çubuğundan Animasyon'a tıklayın ve Yükselme veya Belirme efektini seçin. Efekti yalnızca girişte oynayacak şekilde ayarlayın. Bu, sahnenin ilk hareketidir.
-- [ ] **4. Fincan ve tarih** · Fincana aynı efekti, tarihe de aynı efekti verin. Canva öğeleri ekrandaki sıralarına göre peş peşe oynatır; sıra yanlışsa öğeye sağ tıklayıp animasyon zamanlamasından veya Konum panelindeki katman sırasından düzenleyin. Amaç: başlık → fincan → tarih sırasıyla girmeleri (sahneleme).
-- [ ] **5. Butonu vurgulayın** · Turuncu butona hafif bir Sıçrama/Pop türü vurgu efekti verin. Bu, ikinci ve son efekt türümüzdür; en sonda gelen butonu öne çıkarır (eylem çağrısı).
-- [ ] **6. Süreyi ayarlayın ve önizleyin** · Sayfanın süresini 4 saniye yapın. Oynat ile izleyin: Hareketler acele mi, yavaş mı? Efekt hızlarını Animasyon panelindeki hız ayarıyla değiştirin. Her öğenin girişi göz kırpması kadar (0,5 sn civarı) sürmeli.
+- [ ] **1. Tasarımı açın** · **Özel boyut** 1080 × 1350 px, adı `animasyon_byte_bit`. Arka plan açık gri. 6. haftadaki karuselden logo ve renkleri kopyalayabilirsiniz.
+- [ ] **2. Öğeleri yerleştirin** · Üste lacivert `Biliyor muydun?` başlığı; ortaya yan yana 8 küçük kare ve içlerinde `0` ya da `1` (Roboto Mono, ör. `0 1 0 0 0 0 0 1`); altına büyük `1 byte = 8 bit`; en alta sarı buton `Takip et: @bayu_bilgisayar`. Önce animasyonsuz hâlinin iyi bir tasarım olduğundan emin olun.
+- [ ] **3. Başlığa animasyon verin** · Başlığı seçip **Animasyon**'dan **Yükselme** veya **Belirme** seçin, yalnızca girişte oynasın.
+- [ ] **4. Bitler ve sonuç** · 8 kareyi gruplayıp aynı efekti, `1 byte = 8 bit` yazısına da aynı efekti verin. Sıra: başlık → bitler → sonuç (sahneleme). Sıra yanlışsa animasyon zamanlamasından veya katman sırasından düzeltin.
+- [ ] **5. Butonu vurgulayın** · Sarı butona hafif bir **Sıçrama/Pop** vurgu efekti verin. Bu, ikinci ve son efekt türümüz; en sonda gelen eylem çağrısını öne çıkarır.
+- [ ] **6. Süreyi ayarlayın ve önizleyin** · Sayfa süresi 4 saniye. **Oynat** ile izleyin; her öğenin girişi yaklaşık 0,5 saniye sürsün.
 
-**B. Üç Sayfalık Geri Sayım**
+**B. İki Sayfalık Giriş**
 
-- [ ] **7. Geri sayım sayfaları** · Sayfanın önüne iki sayfa ekleyin. 1. sayfaya dev bir 2 ve altına gün kaldı, 2. sayfaya dev bir 1 ve gün kaldı yazın; zeminleri kahve, yazıları beyaz olsun. Sayıları çoğaltarak üretin ki aynı yerde dursunlar.
-- [ ] **8. Süreler ve geçişler** · Zaman çizelgesini açın. Geri sayım sayfalarını 1 saniye, son sayfayı 4 saniye yapın. Sayfaların arasına geçiş ekle ile aynı yumuşak geçişi (ör. çözülme) koyun. Toplam süre yaklaşık 6 saniye.
-- [ ] **9. İki formatta indirin** · Önce Paylaş → İndir → MP4 Video, sonra aynı tasarımı GIF olarak indirin. İkisini bilgisayarda açıp oynatın.
+- [ ] **7. Giriş sayfaları** · Önüne iki sayfa ekleyin. 1. sayfaya dev `0`, 2. sayfaya dev `1` ve altına `Bilgisayar sadece bunları bilir` yazın; zeminler lacivert, yazılar beyaz. Sayıları çoğaltarak üretin ki aynı yerde dursunlar.
+- [ ] **8. Süreler ve geçişler** · Zaman çizelgesinde giriş sayfaları 1'er saniye, son sayfa 4 saniye. Sayfalar arasına aynı yumuşak geçişi (ör. çözülme) koyun. Toplam yaklaşık 6 saniye.
+- [ ] **9. İki formatta indirin** · Önce **Paylaş → İndir → MP4 Video**, sonra aynı tasarımı **GIF** olarak indirin ve ikisini oynatın.
 
 > [!IMPORTANT]
 > 💡 **"Haa" anı: GIF mi, MP4 mü?**
-> İndirdiğiniz iki dosyaya sağ tıklayıp Özellikler'den boyutlarına bakın: Aynı 6 saniyelik animasyonun GIF'i genellikle MP4'ten kat kat büyüktür. GIF'i büyütüp fincanın gölgelerine ve renk geçişlerine bakın; 256 renk sınırı yüzünden bantlanma ve kumlanma görebilirsiniz. Instagram'ın hareketli gönderileri neden MP4 istediğinin cevabı budur.
+> İki dosyanın boyutuna bakın: Aynı animasyonun GIF'i genellikle MP4'ten kat kat büyüktür ve 256 renk sınırı yüzünden renk geçişlerinde bantlanma görülebilir. Instagram'ın hareketli gönderileri neden MP4 istediğinin cevabı budur.
+
+> [!NOTE]
+> 📣 Bu uygulamayı güzel bitirenlerin çalışmaları bölümümüzün Instagram hesabı **@bayu_bilgisayar**'da paylaşılabilir.
 
 ---
 ## ⭐ Değerlendirme kriterleri
@@ -41,7 +48,7 @@ Korkut Kahve'nin açılışını duyuran, yaklaşık 6 saniyelik animasyonlu bir
 | Sahneleme ve zamanlama (sıra, hız, süre) | **30** | `██████░░░░░░░░░░░░░░` |
 | Hareketin ölçülü kullanımı (en fazla iki efekt, erişilebilirlik) | **20** | `████░░░░░░░░░░░░░░░░` |
 | İlk saniyede dikkat ve son karenin anlaşılırlığı | **20** | `████░░░░░░░░░░░░░░░░` |
-| Kurumsal kimlikle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Seri kimliğiyle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
 | Doğru format, ölçü ve eksiksiz teslim | **15** | `███░░░░░░░░░░░░░░░░░` |
 | **Toplam** | **100** | |
 

@@ -24,8 +24,8 @@
 | Konu 2 — Logo Türleri | 68 |
 | Konu 3 — İyi Bir Logonun Özellikleri | 70 |
 | Konu 4 — Logo Ölçüleri, Versiyonları ve Dosyaları | 72 |
-| Konu 5 — Uygulama: Korkut Kahve Logosu | 74 |
-| Kendin Dene — Kendi Markanın Logosu | 76 |
+| Konu 5 — Uygulama: [🧑‍🏫 Derste birlikte](DERSTE-BIRLIKTE.md) | 74 |
+| Kendin Dene — Bilgi Serinin Logosu | 76 |
 | Bölümün Özeti — Akılda Kalsın | 78 |
 | Değerlendirme Soruları | 79 |
 
@@ -45,7 +45,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="derste"></a>
-## 🧑‍🏫 Derste birlikte: Korkut Kahve Logosu
+## 🧑‍🏫 Derste birlikte: "Bit Bilgi" Seri Logosu
 
 > [!NOTE]
 > Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
@@ -54,24 +54,24 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="gorev"></a>
-## 🎯 Kendin Dene: Kendi Markanın Logosu
+## 🎯 Kendin Dene: Bilgi Serinin Logosu
 
-Bu logo, Proje 1'de (basılı tasarım seti) ve dönem projesinde kullanacağınız kendi markanızın logosudur. Gerçek veya hayalî bir marka seçebilirsiniz: bir kafe, bir yazılım şirketi, bir spor kulübü, bir öğrenci topluluğu, bir el yapımı ürün markası…
+Bu logo, 3.–11. haftalarda üreteceğin **öğretici bilgi serinin** logosudur. Alanımızdan bir konu seç: yazılım, donanım, siber güvenlik, ağlar, yapay zekâ, veritabanı… Serine bir ad ver (ör. *Donanım Dedektifi*, *Python Pratik*, *Siber Kalkan*). Bütün haftalık çalışmaların bu seri kimliğiyle hazırlanacak; yayınlanabilecek olanlar bölümümüzün Instagram hesabı **@bayu_bilgisayar**'da paylaşılacak.
 
-1. **Marka kartını doldurun** · Bilgisayara geçmeden önce aşağıdaki tabloyu doldurun.
+1. **Seri kartını doldurun** · Bilgisayara geçmeden önce aşağıdaki tabloyu doldurun.
 2. **Eskiz çizin** · Kâğıda en az 5 farklı kaba logo fikri çizin. En iyi ikisini seçin.
 3. **Canva'da tasarlayın** · Logo (500 × 500 px) boyutunda, yalnızca temel şekiller, çizim ve yazı kullanarak logonuzu yapın. En fazla 3 renk, en fazla 2 yazı tipi.
 4. **Dört versiyon ve üç test** · Renkli, tek renk, ters ve yalnızca simge versiyonlarını ayrı sayfalarda hazırlayın; küçültme testini yapın.
-5. **Teslim edin** · PNG ve PDF Standart olarak indirin, Canva görüntüleme bağlantısıyla birlikte teslim edin. Marka kartınızı ve eskizlerinizin fotoğrafını da ekleyin.
+5. **Teslim edin** · PNG ve PDF Standart olarak indirin, Canva görüntüleme bağlantısıyla birlikte teslim edin. Seri kartınızı ve eskizlerinizin fotoğrafını da ekleyin.
 
-**Marka kartı**
+**Seri kartı**
 
 | Soru | Cevabınız |
 |---|---|
-| Marka adı | |
-| Ne iş yapıyor? | |
-| Hedef kitlesi kim? | |
-| Markayı anlatan 3 sıfat (ör. samimi, hızlı, güvenilir) | |
+| Seri adı | |
+| Hangi konuyu anlatıyor? (yazılım, donanım, siber güvenlik…) | |
+| Kimin için? (ör. 1. sınıf öğrencileri, lise öğrencileri) | |
+| Seriyi anlatan 3 sıfat (ör. pratik, eğlenceli, güvenilir) | |
 | Ana renk ve vurgu rengi (HEX) | |
 | Logo türü (yazı / harf / simge / amblem / birleşik) | |
 
@@ -86,11 +86,11 @@ Bu logo, Proje 1'de (basılı tasarım seti) ve dönem projesinde kullanacağın
 | Ölçüt | Puan | |
 |---|:---:|---|
 | Sadelik ve özgünlük (hazır ikon/şablon yok) | **25** | `█████░░░░░░░░░░░░░░░` |
-| Markaya uygunluk (marka kartıyla uyum) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Seriye ve konuya uygunluk (seri kartıyla uyum) | **20** | `████░░░░░░░░░░░░░░░░` |
 | Üç testi geçme (küçültme, tek renk, ters) | **20** | `████░░░░░░░░░░░░░░░░` |
 | Renk ve yazı tipi seçimi | **15** | `███░░░░░░░░░░░░░░░░░` |
 | Dört versiyonun eksiksiz teslimi | **10** | `██░░░░░░░░░░░░░░░░░░` |
-| Eskizler ve marka kartı | **10** | `██░░░░░░░░░░░░░░░░░░` |
+| Eskizler ve seri kartı | **10** | `██░░░░░░░░░░░░░░░░░░` |
 | **Toplam** | **100** | |
 
 [⬆️ Başa dön](#icindekiler)

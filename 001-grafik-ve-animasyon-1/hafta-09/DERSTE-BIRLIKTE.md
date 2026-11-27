@@ -4,35 +4,42 @@
 
 </div>
 
-# 🧑‍🏫 Derste birlikte: "Korkut Kahve'de Bir Kış" İnfografiği
+
+# 🧑‍🏫 Derste birlikte: "Sınıfımız ve Teknoloji" İnfografiği
 
 > [!NOTE]
 > Bu uygulamayı **derste Canva'da hep birlikte** yapıyoruz. Bilgisayarının başında adım adım takip et; teslim edilecek ödev [hafta sayfasındaki **Kendin Dene** görevidir](README.md#gorev).
 
-Korkut Kahve'nin ilk kış sezonunu özetleyen A4 bir infografik hazırlıyoruz. *Not: Bu uygulamadaki rakamlar ders için uydurulmuş örnek (hayalî) verilerdir.*
+Sınıfımızın teknoloji alışkanlıklarını özetleyen A4 bir infografik hazırlıyoruz. *Not: Aşağıdaki rakamlar ders için uydurulmuş örnek verilerdir. İsterseniz derste Google Forms ile gerçek bir sınıf anketi yapıp kendi verimizi kullanabiliriz.*
 
 | Veri | Değerler (örnek) | Hangi görsel? |
 |---|---|---|
-| Aylık ortalama satış | 1.200 fincan | Büyük rakam |
-| Kahve tercihleri | Türk kahvesi %45, Latte %25, Espresso %15, Filtre kahve %15 | Pasta grafik |
-| Aylara göre satış | Kasım 900, Aralık 1.150, Ocak 1.300, Şubat 1.250, Mart 1.400 | Çizgi grafik |
-| Tekrar gelen müşteri | 10 müşteriden 8'i | Piktogram |
+| Günlük ortalama ekran süresi | 6 saat | Büyük rakam |
+| En iyi bildiğimiz programlama dili | Python %40, C# %25, JavaScript %20, Java %15 | Pasta grafik |
+| Haftalık kodlama saati | 1. hafta 2, 4. hafta 4, 7. hafta 5, 10. hafta 7, 13. hafta 9 | Çizgi grafik |
+| Evde bilgisayarı olan öğrenci | 10 öğrenciden 7'si | Piktogram |
+
+> [!TIP]
+> 🎨 **Bu uygulamanın renkleri:** lacivert `#1F2A44` · mavi `#3B82F6` · sarı `#FFD43B` · açık gri `#F1F5F9`
 
 ### 🧭 Adım adım
 
-- [ ] **1. Tasarımı açın** · Tasarım oluştur'da A4 Belge (dikey, 210 × 297 mm) seçin. Adını infografik_kis yapın. Arka planı krem #F3E9DC yapın.
-- [ ] **2. Başlık bölümü** · Sayfanın üst kısmına kahve renkli bir şerit koyun. Üstüne beyaz Korkut Kahve'de Bir Kış başlığını (Playfair Display) ve altına küçük turuncu Kasım–Mart sezon özeti alt başlığını yazın. Logonun ters versiyonunu şeridin sağına ekleyin.
-- [ ] **3. Büyük rakam** · Başlığın altına çok büyük, kalın, kahve renkli 1.200 yazın (Montserrat, yaklaşık 80 pt). Altına turuncu fincan / ay ve gri küçük bir açıklama ekleyin: Sezon boyunca aylık ortalama satış. Üçünü gruplayın.
-- [ ] **4. Pasta grafik** · Öğeler → Grafikler'den Pasta grafiği ekleyin. Soldaki veri tablosuna dört satır yazın: Türk kahvesi 45, Latte 25, Espresso 15, Filtre kahve 15. Dilim renklerini paletten verin (kahve, turuncu, açık kahve, krem tonu). Yanına En çok tercih edilen: Türk kahvesi başlığını koyun. Toplamın 100 olduğunu kontrol edin.
-- [ ] **5. Çizgi grafik** · Bir Çizgi grafiği ekleyip ayları ve satışları girin. Çizgi rengini turuncu yapın. Başlık: Satışlar her ay arttı. Bu başlık grafiğin ne anlattığını söyler; okuyucu sonucu kendisi çıkarmak zorunda kalmaz.
-- [ ] **6. Piktogram** · Öğeler'de insan ikon aratıp sade, tek renkli bir insan simgesi seçin. Bir tane ekleyip Ctrl + D ile 10'a çoğaltın, Konum → Eşit aralık ile yan yana dizin. 8'ini kahve, 2'sini açık gri yapın. Altına 10 müşteriden 8'i tekrar geliyor yazın.
-- [ ] **7. Akış ve tutarlılık** · Blokları yukarıdan aşağıya sıralayın: başlık → büyük rakam → pasta → çizgi → piktogram. Blok başlıklarını aynı yazı tipi, boyut ve renkte tutun (biri hazırlanıp çoğaltılır). Bloklar arasında eşit boşluk bırakın.
-- [ ] **8. Kaynak ve kapanış** · En alta küçük gri bir satır ekleyin: Kaynak: Korkut Kahve satış kayıtları ve müşteri anketi (örnek veri). Yanına küçük logo ve @korkutkahve yazın.
-- [ ] **9. İndirin** · Pano için PDF Baskı, sosyal medya için PNG olarak indirin. Instagram'da paylaşılacaksa infografiği 1080 × 1350 boyutunda 3–4 kartlık bir karusele bölmeyi düşünün (6. Bölüm).
+- [ ] **1. Tasarımı açın** · **A4 Belge** (dikey, 210 × 297 mm), adı `infografik_sinifimiz`. Arka plan açık gri `#F1F5F9`.
+- [ ] **2. Başlık bölümü** · Üste lacivert bir şerit; üstüne beyaz `Sınıfımız ve Teknoloji` başlığı ve altına sarı küçük `Bilgisayar Programcılığı 1. sınıf` alt başlığı. Şeridin sağına "bit bilgi" logosunun ters versiyonu.
+- [ ] **3. Büyük rakam** · Başlığın altına çok büyük, kalın, lacivert `6 saat` (yaklaşık 80 pt). Altına gri küçük açıklama: `Günlük ortalama ekran süremiz`. Üçünü gruplayın.
+- [ ] **4. Pasta grafik** · **Öğeler → Grafikler → Pasta grafiği**. Veri tablosuna dört satır: Python 40, C# 25, JavaScript 20, Java 15. Dilim renklerini paletten verin. Yanına `En çok bildiğimiz dil: Python` başlığı. Toplamın 100 olduğunu kontrol edin.
+- [ ] **5. Çizgi grafik** · Bir **Çizgi grafiği** ekleyip haftaları ve saatleri girin, çizgi rengi mavi. Başlık: `Kodlama saatimiz her ay arttı`. Başlık grafiğin ne anlattığını söyler.
+- [ ] **6. Piktogram** · Öğeler'de *bilgisayar ikon* aratıp sade, tek renkli bir dizüstü simgesi seçin. **Ctrl + D** ile 10'a çoğaltıp **Konum → Eşit aralık** ile dizin. 7'sini lacivert, 3'ünü açık gri yapın. Altına `10 öğrenciden 7'sinin evde bilgisayarı var`.
+- [ ] **7. Akış ve tutarlılık** · Sıra: başlık → büyük rakam → pasta → çizgi → piktogram. Blok başlıkları aynı yazı tipi, boyut ve renkte (biri hazırlanıp çoğaltılır); bloklar arasında eşit boşluk.
+- [ ] **8. Kaynak ve kapanış** · En alta küçük gri satır: `Kaynak: Sınıf anketi, 2026 (örnek veri)`. Yanına küçük logo ve `@bayu_bilgisayar`.
+- [ ] **9. İndirin** · Pano için **PDF Baskı**, sosyal medya için **PNG**. Instagram'da paylaşılacaksa 1080 × 1350 boyutunda 3–4 kartlık bir karusele bölmeyi düşünün (6. hafta).
 
 > [!IMPORTANT]
 > 💡 **"Haa" anı: Aynı veri, yanlış grafik**
-> Çizgi grafiğin bir kopyasını pasta grafiğe çevirin (grafiği seçip araç çubuğundan grafik türünü değiştirin): Kasım, Aralık, Ocak... birer dilim olur ve "satışlar arttı" mesajı tamamen kaybolur; pasta grafik zamanı gösteremez. Sonra pasta grafiği sütun grafiğe çevirin: Bu kez çalışır ama "payı ne kadar" duygusu zayıflar. Veriyi doğru görselleştirmek, doğru grafiği seçmekle başlar.
+> Çizgi grafiğin bir kopyasını pasta grafiğe çevirin: Haftalar birer dilim olur ve "her ay arttı" mesajı kaybolur; pasta grafik zamanı gösteremez. Veriyi doğru görselleştirmek doğru grafiği seçmekle başlar.
+
+> [!NOTE]
+> 📣 Bu uygulamayı güzel bitirenlerin çalışmaları bölümümüzün Instagram hesabı **@bayu_bilgisayar**'da paylaşılabilir.
 
 ---
 ## ⭐ Değerlendirme kriterleri

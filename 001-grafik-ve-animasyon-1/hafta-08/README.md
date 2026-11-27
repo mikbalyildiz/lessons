@@ -23,8 +23,8 @@
 | Konu 1 — Broşür Nedir, Türleri Nelerdir? | 163 |
 | Konu 2 — Üç Kırımlı Broşürün Panelleri | 165 |
 | Konu 3 — Broşürde İçerik ve Düzen | 167 |
-| Konu 4 — Uygulama: Korkut Kahve Broşürü | 168 |
-| Kendin Dene — Markanın Tanıtım Broşürü | 170 |
+| Konu 4 — Uygulama: [🧑‍🏫 Derste birlikte](DERSTE-BIRLIKTE.md) | 168 |
+| Kendin Dene — Öğretici Bilgi Broşürü | 170 |
 | Bölümün Özeti — Akılda Kalsın | 171 |
 | Değerlendirme Soruları | 172 |
 
@@ -44,7 +44,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="derste"></a>
-## 🧑‍🏫 Derste birlikte: Korkut Kahve Broşürü
+## 🧑‍🏫 Derste birlikte: Bölüm Tanıtım Broşürü
 
 > [!NOTE]
 > Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
@@ -53,9 +53,9 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="gorev"></a>
-## 🎯 Kendin Dene: Markanın Tanıtım Broşürü
+## 🎯 Kendin Dene: Öğretici Bilgi Broşürü
 
-Kendi markanız için A4, üç kırımlı, çift yüzlü bir tanıtım broşürü tasarlayın.
+Serinin konusunu anlatan A4, üç kırımlı, çift yüzlü bir **bilgi broşürü** tasarla (ör. *Siber güvenlik rehberi*, *Bilgisayar alırken nelere dikkat etmeli?*, *Python'a başlangıç*).
 
 ### ✅ Görev şartları
 
@@ -63,7 +63,7 @@ Teslim etmeden önce hepsini işaretle:
 
 - [ ] Ölçü **297 × 210 mm**, iki sayfa (dış ve iç yüz); taşma payı ve 3 sütunlu kılavuz açık.
 - [ ] Altı panel doğru yerde: ön kapak (dış sağ), arka kapak (dış orta), içe katlanan kapak (dış sol), iç yüz 3 panel.
-- [ ] Ön kapakta logo ve başlık; arka kapakta iletişim bilgileri ve çalışan bir QR kod; iç yüzde en az bir madde işaretli liste ve bir eylem çağrısı.
+- [ ] Ön kapakta logo ve başlık; arka kapakta kaynaklar ve iletişim (ör. @bayu_bilgisayar) ile çalışan bir QR kod (konuyla ilgili bir kaynağa); iç yüzde en az bir madde işaretli liste ve bir eylem çağrısı.
 - [ ] Hiçbir yazı kırım çizgisine 5 mm'den yakın değil; gövde metni en az **9 pt**.
 - [ ] Logonuzun renkleri ve yazı tipleri kullanılsın (en fazla 2 yazı karakteri).
 - [ ] **PDF Baskı** olarak indirin; ayrıca katlanmış maketinizin fotoğrafını teslim edin.
@@ -82,7 +82,7 @@ Teslim etmeden önce hepsini işaretle:
 | Kırım çizgisi, güvenli alan ve baskı kuralları | **20** | `████░░░░░░░░░░░░░░░░` |
 | İçerik düzeni (panel başına tek konu, kısa metin, madde işaretleri) | **20** | `████░░░░░░░░░░░░░░░░` |
 | Metin–görsel dengesi ve hiyerarşi | **20** | `████░░░░░░░░░░░░░░░░` |
-| Kurumsal kimlikle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
+| Seri kimliğiyle tutarlılık | **15** | `███░░░░░░░░░░░░░░░░░` |
 | **Toplam** | **100** | |
 
 [⬆️ Başa dön](#icindekiler)

@@ -24,8 +24,8 @@
 | Konu 2 — Baskı Ölçüleri ve Kâğıt | 86 |
 | Konu 3 — Taşma Payı, Kesim Çizgisi, Güvenli Alan | 88 |
 | Konu 4 — Dosyayı Baskıya Hazırlamak | 90 |
-| Konu 5 — Uygulama: Korkut Kahve Kartviziti | 91 |
-| Kendin Dene — Kendi Markanın Kartviziti | 93 |
+| Konu 5 — Uygulama: [🧑‍🏫 Derste birlikte](DERSTE-BIRLIKTE.md) | 91 |
+| Kendin Dene — Yazılımcı Kartvizitin | 93 |
 | Bölümün Özeti — Akılda Kalsın | 94 |
 | Değerlendirme Soruları | 95 |
 
@@ -45,7 +45,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="derste"></a>
-## 🧑‍🏫 Derste birlikte: Korkut Kahve Kartviziti
+## 🧑‍🏫 Derste birlikte: Yazılımcı Kartviziti
 
 > [!NOTE]
 > Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
@@ -54,9 +54,9 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="gorev"></a>
-## 🎯 Kendin Dene: Kendi Markanın Kartviziti
+## 🎯 Kendin Dene: Yazılımcı Kartvizitin
 
-3. Bölümde tasarladığınız kendi markanızın logosunu kullanarak kendinize (veya markanın bir çalışanına) çift yüzlü bir kartvizit tasarlayın. Bu kartvizit Proje 1'in (basılı tasarım seti) parçası olacak.
+3. haftada tasarladığın seri logonu ve renklerini kullanarak kendine çift yüzlü bir **yazılımcı kartviziti** tasarla. Staj ve iş görüşmelerinde kullanabileceğin gerçek bir kartvizit olsun; arka yüzdeki QR kod GitHub, LinkedIn veya portfolyo sayfana gitsin.
 
 ### ✅ Görev şartları
 
@@ -80,7 +80,7 @@ Teslim etmeden önce hepsini işaretle:
 |---|:---:|---|
 | Baskı kuralları (ölçü, taşma payı, güvenli alan, PDF Baskı) | **30** | `██████░░░░░░░░░░░░░░` |
 | Hiyerarşi ve okunabilirlik | **20** | `████░░░░░░░░░░░░░░░░` |
-| Logo ve renklerle tutarlılık (kurumsal kimlik) | **20** | `████░░░░░░░░░░░░░░░░` |
+| Seri logosu ve renklerle tutarlılık | **20** | `████░░░░░░░░░░░░░░░░` |
 | Hizalama, yakınlık ve beyaz alan | **15** | `███░░░░░░░░░░░░░░░░░` |
 | Çalışan QR kod ve doğru bilgiler | **15** | `███░░░░░░░░░░░░░░░░░` |
 | **Toplam** | **100** | |

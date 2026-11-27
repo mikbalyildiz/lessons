@@ -24,7 +24,7 @@
 | Konu 2 — Hangi Veri, Hangi Grafik? | 180 |
 | Konu 3 — İyi Bir İnfografiğin İlkeleri | 182 |
 | Konu 4 — Canva'da İnfografik Araçları | 184 |
-| Konu 5 — Uygulama: "Korkut Kahve'de Bir Kış" İnfografiği | 185 |
+| Konu 5 — Uygulama: [🧑‍🏫 Derste birlikte](DERSTE-BIRLIKTE.md) | 185 |
 | Kendin Dene — Gerçek Veriyle İnfografik | 187 |
 | Bölümün Özeti — Akılda Kalsın | 188 |
 | Değerlendirme Soruları | 189 |
@@ -44,7 +44,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="derste"></a>
-## 🧑‍🏫 Derste birlikte: "Korkut Kahve'de Bir Kış" İnfografiği
+## 🧑‍🏫 Derste birlikte: "Sınıfımız ve Teknoloji" İnfografiği
 
 > [!NOTE]
 > Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
@@ -55,7 +55,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 <a id="gorev"></a>
 ## 🎯 Kendin Dene: Gerçek Veriyle İnfografik
 
-Gerçek bir veriyle infografik hazırlayın. Konu seçenekleri: markanızın sektörü (ör. Türkiye'de kahve tüketimi), Bayburt (nüfus, öğrenci sayısı, turizm), sınıfınızda yapacağınız küçük bir anket ("Günde kaç saat telefon kullanıyorsunuz?") veya bir süreç ("Bölümümüze kayıt nasıl yapılır?").
+Gerçek bir veriyle infografik hazırlayın. Konu seçenekleri: Türkiye'de internet ve bilgisayar kullanımı (TÜİK *Hanehalkı Bilişim Teknolojileri Kullanım Araştırması*), en popüler programlama dilleri (*Stack Overflow Developer Survey*, *TIOBE Index*), sınıfınızda yapacağınız küçük bir anket ("Günde kaç saat ekran başındasınız?", "Hangi programlama dilini biliyorsunuz?") veya bir süreç ("Bir web sayfası nasıl yüklenir?", "Bilgisayar açılınca neler olur?").
 
 ### ✅ Görev şartları
 

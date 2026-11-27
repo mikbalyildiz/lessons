@@ -25,8 +25,8 @@
 | Konu 3 — Telefonla Çekim İpuçları | 219 |
 | Konu 4 — Ses, Müzik, Altyazı ve Güvenli Bölge | 220 |
 | Konu 5 — Canva'da Video | 222 |
-| Konu 6 — Uygulama: Korkut Kahve Reels'i | 223 |
-| Kendin Dene — Markanın Tanıtım Videosu | 225 |
+| Konu 6 — Uygulama: [🧑‍🏫 Derste birlikte](DERSTE-BIRLIKTE.md) | 223 |
+| Kendin Dene — Öğretici Kısa Video (Reels) | 225 |
 | Bölümün Özeti — Akılda Kalsın | 226 |
 | Değerlendirme Soruları | 227 |
 
@@ -46,7 +46,7 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="derste"></a>
-## 🧑‍🏫 Derste birlikte: Korkut Kahve Reels'i
+## 🧑‍🏫 Derste birlikte: "15 Saniyede 3 Kısayol" Reels'i
 
 > [!NOTE]
 > Bu hafta derste Canva'da hep birlikte yapacağımız uygulamanın adım adım anlatımı ayrı bir sayfada:
@@ -55,9 +55,9 @@ Bu haftanın sonunda şunları yapabileceksiniz:
 
 ---
 <a id="gorev"></a>
-## 🎯 Kendin Dene: Markanın Tanıtım Videosu
+## 🎯 Kendin Dene: Öğretici Kısa Video (Reels)
 
-Kendi markanız için 15–30 saniyelik dikey bir tanıtım videosu hazırlayın. Bu video, dönem projesindeki dijital tanıtım kampanyasının son ve en önemli parçasıdır.
+Serinin konusuyla ilgili 15–30 saniyelik **öğretici bir dikey video** (Reels) hazırla (ör. *Bilmen gereken 3 kısayol*, *Kasanın içinde ne var?*, *30 saniyede değişken nedir?*). Bu video dönemin son ve en önemli parçasıdır; seçilenler **@bayu_bilgisayar**'da paylaşılacak.
 
 ### ✅ Görev şartları
 
@@ -68,7 +68,7 @@ Teslim etmeden önce hepsini işaretle:
 - [ ] En az 3 çekim (kendi çekiminiz önerilir; stok video da olabilir) ve en az bir ara görüntü (B-roll).
 - [ ] Yazılar ve logo güvenli bölgede; sessiz izlendiğinde de anlaşılsın (yazı/altyazı).
 - [ ] Müzik yalnızca Canva kütüphanesinden veya telifsiz kaynaktan; konuşma varsa müzik altında kalsın.
-- [ ] Markanızın renkleri, yazı tipleri ve logosu kullanılsın; geçiş en fazla bir iki yerde.
+- [ ] Serinizin renkleri, yazı tipleri ve logosu kullanılsın; geçiş en fazla bir iki yerde.
 - [ ] **MP4 (1080p)** olarak indirin; hikâye tahtasını ve kapak görselini de teslim edin.
 
 > [!IMPORTANT]
@@ -85,7 +85,7 @@ Teslim etmeden önce hepsini işaretle:
 | Çekim ve kurgu kalitesi (ışık, sabitlik, süreler, kesmeler) | **20** | `████░░░░░░░░░░░░░░░░` |
 | Yazı, altyazı ve güvenli bölge | **20** | `████░░░░░░░░░░░░░░░░` |
 | Ses ve müzik (telif, denge) | **15** | `███░░░░░░░░░░░░░░░░░` |
-| Kurumsal kimlikle tutarlılık ve kapak görseli | **20** | `████░░░░░░░░░░░░░░░░` |
+| Seri kimliğiyle tutarlılık ve kapak görseli | **20** | `████░░░░░░░░░░░░░░░░` |
 | **Toplam** | **100** | |
 
 [⬆️ Başa dön](#icindekiler)

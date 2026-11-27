@@ -8,11 +8,11 @@
 
 <img src="https://img.shields.io/badge/T%C3%BCr-Sunum-ef4444?style=for-the-badge" alt="Tür"> <img src="https://img.shields.io/badge/S%C3%BCre-3%E2%80%935%20dk-334155?style=for-the-badge" alt="Süre">
 
-> **🎯 Amaç:** Kendi markanın 3. haftadan bugüne yolculuğunu sınıfa sunmak.
+> **🎯 Amaç:** Öğretici bilgi serinin 3. haftadan bugüne yolculuğunu sınıfa sunmak.
 
 ## 📋 Sunumda olması gerekenler
 
-1. **Marka hikâyesi:** Adı, ne yaptığı, hedef kitlesi, 3 sıfatla kişiliği.
+1. **Seri kartı:** Adı, hangi konuyu anlattığı, kimin için olduğu, 3 sıfatla kişiliği.
 2. **Logo ailesi:** Ana, tek renk, ters ve ikon versiyonları.
 3. **Renk paleti ve yazı tipleri:** HEX kodlarıyla.
 4. **Projeler:** Kartvizit, afiş, sosyal medya seti, hikâye, broşür, infografik, animasyon ve video.
@@ -22,7 +22,7 @@
 
 | Ölçüt | Puan |
 |---|:---:|
-| Marka bütünlüğü ve tutarlılık | **30** |
+| Seri bütünlüğü ve tutarlılık | **30** |
 | Projelerin kalitesi ve gelişim | **30** |
 | Sunum dosyasının tasarımı | **20** |
 | Anlatım ve süre yönetimi | **20** |
