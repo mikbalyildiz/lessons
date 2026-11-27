@@ -1,51 +1,41 @@
+<div align="center">
+
 # 🎓 Dersler
 
-**Öğr. Gör. Muhammet İkbal YILDIZ** · Bayburt Üniversitesi TBMYO
+### Öğr. Gör. Muhammet İkbal YILDIZ · Bayburt Üniversitesi TBMYO
 
-Derslerin haftalık projeleri, teslim kuralları ve tüm detayları burada.
+<img src="https://img.shields.io/badge/B%C3%B6l%C3%BCm-Bilgisayar%20Programc%C4%B1l%C4%B1%C4%9F%C4%B1-7c3aed?style=for-the-badge" alt="Bölüm"> <img src="https://img.shields.io/badge/Ders-2-06b6d4?style=for-the-badge" alt="Ders sayısı"> <a href="https://www.ikbalyildiz.com"><img src="https://img.shields.io/badge/Web-ikbalyildiz.com-f59e0b?style=for-the-badge" alt="Web"></a>
 
-### 👉 [Ders sitesini aç](https://mikbalyildiz.github.io/lessons/)
+Derslerin **haftalık projeleri**, **görevler**, **adımlar**, **teslim kuralları** ve **puanlama** burada.<br>
+Dersine tıkla, haftanı bul, başla. 🚀
 
-| No | Ders | Site | Klasör |
-|---|---|---|---|
-| 000 | 🐙 GitHub Kurulum | [Aç](https://mikbalyildiz.github.io/lessons/000-github-kurulum/) | [`000-github-kurulum`](000-github-kurulum) |
-| 001 | 🎨 Grafik ve Animasyon I (Canva) | [Aç](https://mikbalyildiz.github.io/lessons/001-grafik-ve-animasyon-1/) | [`001-grafik-ve-animasyon-1`](001-grafik-ve-animasyon-1) |
-
-Beğendiysen sağ üstten ⭐ **Star** vermeyi unutma!
+</div>
 
 ---
 
-## Öğretmen notları
+## 📚 Dersler
 
-### Klasör yapısı
+| | Ders | İçerik | |
+|:---:|---|---|:---:|
+| 🐙 | **[000. GitHub Kurulum](000-github-kurulum/)** | GitHub hesabını aç, repoyu takip et. Buradan başla. | [➡️ Aç](000-github-kurulum/) |
+| 🎨 | **[001. Grafik ve Animasyon I](001-grafik-ve-animasyon-1/)** | Canva ile logo, kartvizit, afiş, sosyal medya, hikâye, broşür, infografik, animasyon ve kısa video. 3.–9. haftalarda 7 proje. | [➡️ Aç](001-grafik-ve-animasyon-1/) |
 
-```
-lessons/
-├── index.html              Ana sayfa (tüm dersler)
-├── dersler.js              Ana sayfadaki ders listesi
-├── assets/                 Ortak tasarım (ders.css) ve sayfa oluşturucu (ders.js)
-├── 000-github-kurulum/     Öğrenciler için GitHub başlangıç rehberi
-├── 001-grafik-ve-animasyon-1/
-│   ├── veri.js             ← Dersin tüm içeriği (haftalar, projeler, puanlama)
-│   ├── index.html          Ders sayfası
-│   ├── proje.html          Proje detay sayfası (proje.html?hafta=3)
-│   └── galeri/             Öğrenci vitrini görselleri
-└── _sablon/                Yeni ders için boş şablon
-```
+> [!TIP]
+> İlk kez geliyorsan önce **[000. GitHub Kurulum](000-github-kurulum/)** sayfasını oku.
 
-### İçeriği değiştirmek
+<details>
+<summary><b>👩‍🏫 Öğretmen notu: yeni ders nasıl eklenir?</b></summary>
 
-Sayfalardaki her şey dersin klasöründeki **`veri.js`** dosyasından gelir. GitHub'da dosyayı açıp ✏️ ile düzenleyip **Commit changes** demeniz yeterli; site 1-2 dakika içinde güncellenir.
+1. [`_sablon`](_sablon/) klasöründeki `README.md` dosyasını açıp içeriğini kopyalayın.
+2. **Add file → Create new file** ile `002-ders-adi/README.md` oluşturun (klasör adında Türkçe karakter ve boşluk kullanmayın) ve şablonu yapıştırıp doldurun.
+3. Bu sayfadaki **📚 Dersler** tablosuna bir satır ekleyin.
 
-- Teslim tarihi eklemek: ilgili haftaya `tarih: "2027-03-12"` yazın.
-- Vitrine çalışma eklemek: görseli `galeri/` klasörüne yükleyip `galeri` listesine `{ gorsel: "galeri/dosya.png", baslik: "Ayşe K. · logo", hafta: 3 }` ekleyin.
+</details>
 
-### Yeni ders eklemek
+---
 
-1. `_sablon` klasörünü kopyalayıp adını değiştirin: `002-ders-adi` (Türkçe karakter ve boşluk kullanmayın).
-2. İçindeki `veri.js` dosyasını doldurun.
-3. Kök klasördeki `dersler.js` dosyasına dersi ekleyin ve bu README'deki tabloya bir satır ekleyin.
+<div align="center">
 
-### GitHub Pages
+⭐ Beğendiysen sağ üstten **Star** ver, 👀 **Watch** ile yeni haftalardan haberdar ol!
 
-**Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)`** ayarlıdır. Site adresi: https://mikbalyildiz.github.io/lessons/
+</div>
