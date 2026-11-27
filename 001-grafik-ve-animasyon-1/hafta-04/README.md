@@ -11,7 +11,26 @@
 > **🎯 Amaç:** Baskı mantığını öğren: taşma payı, güvenli alan ve baskıya hazır PDF ile çift yüzlü bir kartvizit hazırla.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+**Hızlı erişim:** [📖 Konular](#ders) · [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+
+<a id="ders"></a>
+## 📖 Bu haftanın konuları
+
+1. Kartvizit nedir?
+2. Baskı ölçüleri ve kâğıt
+3. Taşma payı, kesim çizgisi, güvenli alan
+4. Dosyayı baskıya hazırlamak
+5. Uygulama: Korkut Kahve kartviziti
+
+## 🎓 Öğrenim çıktıları
+
+Bu haftanın sonunda öğrenci:
+
+- Kartvizitin işlevini ve standart ölçüsünü açıklar.
+- Taşma payı, kesim çizgisi ve güvenli alan kavramlarını uygular.
+- Baskıya hazır PDF dosyası oluşturur.
+
+[⬆️ Başa dön](#icindekiler)
 
 ---
 <a id="gorev"></a>

@@ -30,10 +30,10 @@ Haftana tıkla, o haftanın sayfası açılsın. 👇
 | **7** | Fotoğrafla Çalışma ve Hikâye Tasarımı | 📸 **[Montajlı Hikâye](hafta-07/)** | [➡️ Aç](hafta-07/) |
 | **8** | Broşür Tasarımı | 📰 **[Tanıtım Broşürü](hafta-08/)** | [➡️ Aç](hafta-08/) |
 | **9** | İnfografik Tasarımı | 📊 **[Gerçek Veriyle İnfografik](hafta-09/)** | [➡️ Aç](hafta-09/) |
-| 10 | 📖 [Animasyonun Temelleri](hafta-10/) | — | [➡️ Aç](hafta-10/) |
-| 11 | 📖 [Kısa Video Tasarımı](hafta-11/) | — | [➡️ Aç](hafta-11/) |
-| 12 | 📖 [Dönem Projesi Atölyesi](hafta-12/) | — | [➡️ Aç](hafta-12/) |
-| 13 | 📖 [Dönem Projesi Atölyesi](hafta-13/) | — | [➡️ Aç](hafta-13/) |
+| 10 | 🎞️ [Animasyonun Temelleri](hafta-10/) | — | [➡️ Aç](hafta-10/) |
+| 11 | 🎬 [Kısa Video Tasarımı](hafta-11/) | — | [➡️ Aç](hafta-11/) |
+| 12 | 🛠️ [Dönem Projesi Atölyesi · 1](hafta-12/) | — | [➡️ Aç](hafta-12/) |
+| 13 | 🛠️ [Dönem Projesi Atölyesi · 2](hafta-13/) | — | [➡️ Aç](hafta-13/) |
 | 14 | 🎤 [Portfolyo Sunumları](hafta-14/) | — | [➡️ Aç](hafta-14/) |
 
 ---

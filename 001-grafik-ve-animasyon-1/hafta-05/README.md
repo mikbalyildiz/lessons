@@ -11,7 +11,27 @@
 > **🎯 Amaç:** Tipografi ve hiyerarşiyle uzaktan bakıldığında 3 saniyede anlaşılan A3 bir afiş tasarla.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+**Hızlı erişim:** [📖 Konular](#ders) · [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+
+<a id="ders"></a>
+## 📖 Bu haftanın konuları
+
+1. Afiş nedir?
+2. Afişin kompozisyonu
+3. Tipografi
+4. Okunabilirlik ve yazı tipi eşleştirme
+5. Canva'da metinle çalışmak
+6. Uygulama: Korkut Kahve açılış afişi
+
+## 🎓 Öğrenim çıktıları
+
+Bu haftanın sonunda öğrenci:
+
+- Afişin kompozisyon ilkelerini açıklar.
+- Yazı tiplerini sınıflandırır ve uyumlu eşleştirmeler yapar.
+- Okunabilirlik ve hiyerarşi kurallarına uygun bir afiş tasarlar.
+
+[⬆️ Başa dön](#icindekiler)
 
 ---
 <a id="gorev"></a>

@@ -11,7 +11,26 @@
 > **🎯 Amaç:** Gerçek bir veri setini seçip doğru grafik türleriyle, bir bakışta anlaşılan ve kaynağı belli bir infografik tasarla.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+**Hızlı erişim:** [📖 Konular](#ders) · [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+
+<a id="ders"></a>
+## 📖 Bu haftanın konuları
+
+1. İnfografik nedir?
+2. Hangi veri, hangi grafik?
+3. İyi bir infografiğin ilkeleri
+4. Canva'da infografik araçları
+5. Uygulama: "Korkut Kahve'de Bir Kış" infografiği
+
+## 🎓 Öğrenim çıktıları
+
+Bu haftanın sonunda öğrenci:
+
+- İnfografiğin amacını açıklar.
+- Veri türüne uygun grafik seçer.
+- Gerçek ve kaynaklı bir veriyle infografik tasarlar.
+
+[⬆️ Başa dön](#icindekiler)
 
 ---
 <a id="gorev"></a>

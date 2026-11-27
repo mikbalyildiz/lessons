@@ -11,7 +11,25 @@
 > **🎯 Amaç:** Panellerin katlanma sırasını doğru kurgulayıp markanı tanıtan baskıya hazır bir üç kırımlı broşür tasarla.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+**Hızlı erişim:** [📖 Konular](#ders) · [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+
+<a id="ders"></a>
+## 📖 Bu haftanın konuları
+
+1. Broşür nedir, türleri
+2. Üç kırımlı broşürün panelleri
+3. Broşürde içerik ve düzen
+4. Uygulama: Korkut Kahve broşürü
+
+## 🎓 Öğrenim çıktıları
+
+Bu haftanın sonunda öğrenci:
+
+- Broşür türlerini açıklar.
+- Üç kırımlı broşürün panel sırasını kurgular.
+- İçeriği panellere düzenli biçimde yerleştirir.
+
+[⬆️ Başa dön](#icindekiler)
 
 ---
 <a id="gorev"></a>

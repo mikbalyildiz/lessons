@@ -11,7 +11,27 @@
 > **🎯 Amaç:** Markanı tanımla ve her boyutta, her zeminde okunabilen sade bir logo ailesi tasarla.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+**Hızlı erişim:** [📖 Konular](#ders) · [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+
+<a id="ders"></a>
+## 📖 Bu haftanın konuları
+
+1. Logo, marka ve kurumsal kimlik
+2. Logo türleri
+3. İyi bir logonun özellikleri
+4. Logo ölçüleri, versiyonları ve dosyaları
+5. Uygulama: Korkut Kahve logosu
+
+## 🎓 Öğrenim çıktıları
+
+Bu haftanın sonunda öğrenci:
+
+- Logo, marka ve kurumsal kimlik kavramlarını ayırt eder.
+- Logo türlerini örneklerle açıklar.
+- İyi bir logonun özelliklerine göre bir logoyu değerlendirir.
+- Bir logonun ana, tek renk, ters ve ikon versiyonlarını hazırlar.
+
+[⬆️ Başa dön](#icindekiler)
 
 ---
 <a id="gorev"></a>

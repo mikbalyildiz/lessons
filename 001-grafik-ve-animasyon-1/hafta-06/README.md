@@ -11,7 +11,30 @@
 > **🎯 Amaç:** Markan için gerekçeli bir renk paleti kur ve bu paletle birbirine bağlı, kaydırmaya teşvik eden bir karusel tasarla.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+**Hızlı erişim:** [📖 Konular](#ders) · [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+
+<a id="ders"></a>
+## 📖 Bu haftanın konuları
+
+1. Rengin üç özelliği
+2. Renk çemberi
+3. Renk uyumları
+4. Renk psikolojisi
+5. Renk paleti kurmak
+6. Sosyal medya tasarımı
+7. Canva'da renkle çalışmak
+8. Uygulama: Korkut Kahve karuseli
+
+## 🎓 Öğrenim çıktıları
+
+Bu haftanın sonunda öğrenci:
+
+- Rengin ton, doygunluk ve değer özelliklerini açıklar.
+- Renk çemberini kullanarak renk uyumları oluşturur.
+- Bir marka için gerekçeli bir renk paleti kurar.
+- Sosyal medya için tutarlı bir gönderi seti tasarlar.
+
+[⬆️ Başa dön](#icindekiler)
 
 ---
 <a id="gorev"></a>

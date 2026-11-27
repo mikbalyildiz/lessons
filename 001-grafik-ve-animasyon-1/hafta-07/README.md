@@ -11,7 +11,28 @@
 > **🎯 Amaç:** Fotoğrafları düzenleyip maskeleyerek, güvenli bölgeye dikkat eden 3 karelik dikey bir hikâye tasarla.
 
 <a id="icindekiler"></a>
-**Hızlı erişim:** [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+**Hızlı erişim:** [📖 Konular](#ders) · [🎯 Görev](#gorev) · [💡 Bilmen gerekenler](#bilgi) · [🧭 Adımlar](#adimlar) · [📦 Teslim](#teslim) · [✅ Kontrol](#kontrol) · [⭐ Puanlama](#puanlama) · [✨ İpuçları](#ipuclari)
+
+<a id="ders"></a>
+## 📖 Bu haftanın konuları
+
+1. Doğru fotoğrafı seçmek
+2. Telif hakları ve yasal görsel kullanımı
+3. Temel fotoğraf düzenleme
+4. Maskeleme ve fotoğraf montajı
+5. Hikâye tasarımı
+6. Uygulama: "Bayburt'ta Bir Fincan" hikâyesi
+
+## 🎓 Öğrenim çıktıları
+
+Bu haftanın sonunda öğrenci:
+
+- Projeye uygun ve yasal olarak kullanılabilir fotoğraf seçer.
+- Temel fotoğraf düzenlemelerini yapar.
+- Maskeleme ile fotoğraf montajı oluşturur.
+- Güvenli bölgeye uygun bir hikâye tasarlar.
+
+[⬆️ Başa dön](#icindekiler)
 
 ---
 <a id="gorev"></a>
